@@ -907,7 +907,14 @@ function recordEventScores(p) {
   }
 
   if (targetRow === -1) {
-    return `⚠️ 找不到代碼為 ${p.event} 的賽事項目。請確認項目名稱。`;
+    const defaultNameMap = {
+      parentFun: '親子趣味賽-協力運球',
+      rainbow: '趣味競賽-蟲蟲危機',
+      dodge: '熱血美式躲避球循環賽'
+    };
+    eventName = defaultNameMap[p.event] || p.event;
+    sheet.appendRow(['12/05 (六)', eventName, p.event, 0, 0, 0, '', '裁判登記 (LINE)', new Date()]);
+    targetRow = sheet.getLastRow();
   }
 
   // 取得原列資料
@@ -1027,6 +1034,23 @@ function ensureSheetHeaders(ss) {
       ['12/05 (六)', '大隊接力-四五六年級組', 'relayHigh', 8, 4, 6, '綠隊冠軍(+8)、紅隊亞軍(+6)、藍隊季軍(+4)', '大會裁判組', new Date()]
     ];
     eventSheet.getRange(2, 1, defaultEvents.length, 9).setValues(defaultEvents);
+  } else {
+    // 🛡️ 智慧自癒補齊：若現有試算表缺少最新賽事（如 parentFun 親子趣味賽），自動在尾端補上一列！
+    const existingData = eventSheet.getDataRange().getValues();
+    const existingCodes = existingData.slice(1).map(r => String(r[2]).trim());
+    if (!existingCodes.includes('parentFun')) {
+      eventSheet.appendRow([
+        '12/05 (六)',
+        '親子趣味賽-協力運球',
+        'parentFun',
+        8,
+        6,
+        4,
+        '綠隊冠軍(+8)、藍隊亞軍(+6)、紅隊季軍(+4)',
+        '大會裁判組',
+        new Date()
+      ]);
+    }
   }
 
   // 2. 個人短跑得獎榜分頁
