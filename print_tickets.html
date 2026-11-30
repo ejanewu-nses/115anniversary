@@ -138,14 +138,14 @@
       <span class="text-xs font-black text-gray-400 mr-2 uppercase tracking-wider">班級快速篩選：</span>
       <button onclick="filterTickets('all')" class="filter-btn active px-3 py-1.5 rounded-lg text-xs font-bold bg-red-600 text-white shadow-sm transition">全部 (160張 / 20頁)</button>
       <button onclick="filterTickets('kindergarten')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">幼兒園 (16人)</button>
-      <button onclick="filterTickets('grade1')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">一甲 (13人)</button>
+      <button onclick="filterTickets('grade1')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">一甲 (14人)</button>
       <button onclick="filterTickets('grade2')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">二甲 (18人)</button>
       <button onclick="filterTickets('grade3')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">三甲 (14人)</button>
       <button onclick="filterTickets('grade4')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">四甲 (18人)</button>
       <button onclick="filterTickets('grade5')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">五甲 (17人)</button>
       <button onclick="filterTickets('grade6')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">六甲 (19人)</button>
       <button onclick="filterTickets('staff')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">教職員 (39人)</button>
-      <button onclick="filterTickets('guest')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">現場備用 (6張)</button>
+      <button onclick="filterTickets('guest')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-gray-100 text-gray-700 hover:bg-gray-200 transition">現場備用 (5張)</button>
     </div>
 
     <div class="mt-4 p-3 bg-amber-50 rounded-2xl border border-amber-200 text-xs text-amber-900 flex items-center justify-between">
@@ -165,8 +165,8 @@
     let allMembersData = [];
     const TICKETS_PER_PAGE = 8;
 
-    const backupTickets = Array.from({ length: 6 }, (_, i) => ({
-      id: 155 + i,
+    const backupTickets = Array.from({ length: 5 }, (_, i) => ({
+      id: 156 + i,
       category: 'guest',
       category_name: '貴賓／志工專用',
       seat_str: '現場加碼',
