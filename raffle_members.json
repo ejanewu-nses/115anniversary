@@ -349,6 +349,18 @@
   },
   {
     "id": 30,
+    "category": "grade1",
+    "category_name": "一年甲班",
+    "grade_num": 1,
+    "seat": 14,
+    "seat_str": "14",
+    "name": "劉鈺絜",
+    "role": "學生",
+    "title": "一年甲班學生",
+    "display_label": "一甲 14號 劉鈺絜"
+  },
+  {
+    "id": 31,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -360,7 +372,7 @@
     "display_label": "二甲 01號 黃建霆"
   },
   {
-    "id": 31,
+    "id": 32,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -372,7 +384,7 @@
     "display_label": "二甲 02號 黃世瑋"
   },
   {
-    "id": 32,
+    "id": 33,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -384,7 +396,7 @@
     "display_label": "二甲 03號 曾紹愷"
   },
   {
-    "id": 33,
+    "id": 34,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -396,7 +408,7 @@
     "display_label": "二甲 04號 邱恩俊"
   },
   {
-    "id": 34,
+    "id": 35,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -408,7 +420,7 @@
     "display_label": "二甲 05號 吳楷鈞"
   },
   {
-    "id": 35,
+    "id": 36,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -420,7 +432,7 @@
     "display_label": "二甲 06號 邱士軒"
   },
   {
-    "id": 36,
+    "id": 37,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -432,7 +444,7 @@
     "display_label": "二甲 07號 顏淓鋙"
   },
   {
-    "id": 37,
+    "id": 38,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -444,7 +456,7 @@
     "display_label": "二甲 08號 楊佳瑜"
   },
   {
-    "id": 38,
+    "id": 39,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -456,7 +468,7 @@
     "display_label": "二甲 09號 樊沛恩"
   },
   {
-    "id": 39,
+    "id": 40,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -468,7 +480,7 @@
     "display_label": "二甲 10號 蘇潁心"
   },
   {
-    "id": 40,
+    "id": 41,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -480,7 +492,7 @@
     "display_label": "二甲 11號 楊珍恬"
   },
   {
-    "id": 41,
+    "id": 42,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -492,7 +504,7 @@
     "display_label": "二甲 12號 黃姵潔"
   },
   {
-    "id": 42,
+    "id": 43,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -504,7 +516,7 @@
     "display_label": "二甲 13號 劉恩語"
   },
   {
-    "id": 43,
+    "id": 44,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -516,7 +528,7 @@
     "display_label": "二甲 14號 黃詩柔"
   },
   {
-    "id": 44,
+    "id": 45,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -528,7 +540,7 @@
     "display_label": "二甲 15號 郭沛貽"
   },
   {
-    "id": 45,
+    "id": 46,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -540,7 +552,7 @@
     "display_label": "二甲 16號 蔡理璇"
   },
   {
-    "id": 46,
+    "id": 47,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -552,7 +564,7 @@
     "display_label": "二甲 17號 張巧沛"
   },
   {
-    "id": 47,
+    "id": 48,
     "category": "grade2",
     "category_name": "二年甲班",
     "grade_num": 2,
@@ -564,7 +576,7 @@
     "display_label": "二甲 18號 柯允菲"
   },
   {
-    "id": 48,
+    "id": 49,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -576,7 +588,7 @@
     "display_label": "三甲 01號 林進陞"
   },
   {
-    "id": 49,
+    "id": 50,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -588,7 +600,7 @@
     "display_label": "三甲 02號 黃柏嘉"
   },
   {
-    "id": 50,
+    "id": 51,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -600,7 +612,7 @@
     "display_label": "三甲 03號 陳睿謙"
   },
   {
-    "id": 51,
+    "id": 52,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -612,7 +624,7 @@
     "display_label": "三甲 04號 施慎和"
   },
   {
-    "id": 52,
+    "id": 53,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -624,7 +636,7 @@
     "display_label": "三甲 05號 葉涅山"
   },
   {
-    "id": 53,
+    "id": 54,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -636,7 +648,7 @@
     "display_label": "三甲 06號 黃邦睿"
   },
   {
-    "id": 54,
+    "id": 55,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -648,7 +660,7 @@
     "display_label": "三甲 07號 李宇樂"
   },
   {
-    "id": 55,
+    "id": 56,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -660,7 +672,7 @@
     "display_label": "三甲 08號 郭子翔"
   },
   {
-    "id": 56,
+    "id": 57,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -672,7 +684,7 @@
     "display_label": "三甲 09號 邱亞忻"
   },
   {
-    "id": 57,
+    "id": 58,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -684,7 +696,7 @@
     "display_label": "三甲 10號 蔡喬捷"
   },
   {
-    "id": 58,
+    "id": 59,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -696,7 +708,7 @@
     "display_label": "三甲 11號 林姿妤"
   },
   {
-    "id": 59,
+    "id": 60,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -708,7 +720,7 @@
     "display_label": "三甲 12號 郭俞岑"
   },
   {
-    "id": 60,
+    "id": 61,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -720,7 +732,7 @@
     "display_label": "三甲 13號 葉芷安"
   },
   {
-    "id": 61,
+    "id": 62,
     "category": "grade3",
     "category_name": "三年甲班",
     "grade_num": 3,
@@ -732,7 +744,7 @@
     "display_label": "三甲 14號 王畇霏"
   },
   {
-    "id": 62,
+    "id": 63,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -744,7 +756,7 @@
     "display_label": "四甲 01號 黃祐嘉"
   },
   {
-    "id": 63,
+    "id": 64,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -756,7 +768,7 @@
     "display_label": "四甲 02號 陳敬倫"
   },
   {
-    "id": 64,
+    "id": 65,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -768,7 +780,7 @@
     "display_label": "四甲 03號 邱弘富"
   },
   {
-    "id": 65,
+    "id": 66,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -780,7 +792,7 @@
     "display_label": "四甲 04號 黃凱崙"
   },
   {
-    "id": 66,
+    "id": 67,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -792,7 +804,7 @@
     "display_label": "四甲 05號 王宣錡"
   },
   {
-    "id": 67,
+    "id": 68,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -804,7 +816,7 @@
     "display_label": "四甲 06號 黃震興"
   },
   {
-    "id": 68,
+    "id": 69,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -816,7 +828,7 @@
     "display_label": "四甲 07號 陳伯瑞"
   },
   {
-    "id": 69,
+    "id": 70,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -828,7 +840,7 @@
     "display_label": "四甲 08號 吳家樂"
   },
   {
-    "id": 70,
+    "id": 71,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -840,7 +852,7 @@
     "display_label": "四甲 09號 林雨晴"
   },
   {
-    "id": 71,
+    "id": 72,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -852,7 +864,7 @@
     "display_label": "四甲 10號 蔡依璇"
   },
   {
-    "id": 72,
+    "id": 73,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -864,7 +876,7 @@
     "display_label": "四甲 11號 翁梓綝"
   },
   {
-    "id": 73,
+    "id": 74,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -876,7 +888,7 @@
     "display_label": "四甲 12號 陳品彤"
   },
   {
-    "id": 74,
+    "id": 75,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -888,7 +900,7 @@
     "display_label": "四甲 13號 蘇亮伃"
   },
   {
-    "id": 75,
+    "id": 76,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -900,7 +912,7 @@
     "display_label": "四甲 14號 方婕薰"
   },
   {
-    "id": 76,
+    "id": 77,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -912,7 +924,7 @@
     "display_label": "四甲 15號 黃晨瑄"
   },
   {
-    "id": 77,
+    "id": 78,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -924,7 +936,7 @@
     "display_label": "四甲 16號 邱子瑜"
   },
   {
-    "id": 78,
+    "id": 79,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -936,7 +948,7 @@
     "display_label": "四甲 17號 楊佳恩"
   },
   {
-    "id": 79,
+    "id": 80,
     "category": "grade4",
     "category_name": "四年甲班",
     "grade_num": 4,
@@ -948,7 +960,7 @@
     "display_label": "四甲 18號 陳采緹"
   },
   {
-    "id": 80,
+    "id": 81,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -960,7 +972,7 @@
     "display_label": "五甲 01號 陳致愷"
   },
   {
-    "id": 81,
+    "id": 82,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -972,7 +984,7 @@
     "display_label": "五甲 02號 黃鈞瑋"
   },
   {
-    "id": 82,
+    "id": 83,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -984,7 +996,7 @@
     "display_label": "五甲 03號 黃俊佑"
   },
   {
-    "id": 83,
+    "id": 84,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -996,7 +1008,7 @@
     "display_label": "五甲 04號 莊迪元"
   },
   {
-    "id": 84,
+    "id": 85,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1008,7 +1020,7 @@
     "display_label": "五甲 05號 夘嵊彬"
   },
   {
-    "id": 85,
+    "id": 86,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1020,7 +1032,7 @@
     "display_label": "五甲 06號 吳羿辰"
   },
   {
-    "id": 86,
+    "id": 87,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1032,7 +1044,7 @@
     "display_label": "五甲 07號 王浩宸"
   },
   {
-    "id": 87,
+    "id": 88,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1044,7 +1056,7 @@
     "display_label": "五甲 08號 陳奕辰"
   },
   {
-    "id": 88,
+    "id": 89,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1056,7 +1068,7 @@
     "display_label": "五甲 09號 陳浩銘"
   },
   {
-    "id": 89,
+    "id": 90,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1068,7 +1080,7 @@
     "display_label": "五甲 10號 王威霖"
   },
   {
-    "id": 90,
+    "id": 91,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1080,7 +1092,7 @@
     "display_label": "五甲 11號 劉濬賓"
   },
   {
-    "id": 91,
+    "id": 92,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1092,7 +1104,7 @@
     "display_label": "五甲 12號 林浩哲"
   },
   {
-    "id": 92,
+    "id": 93,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1104,7 +1116,7 @@
     "display_label": "五甲 13號 蔡岳辰"
   },
   {
-    "id": 93,
+    "id": 94,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1116,7 +1128,7 @@
     "display_label": "五甲 14號 黃晨涵"
   },
   {
-    "id": 94,
+    "id": 95,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1128,7 +1140,7 @@
     "display_label": "五甲 15號 李姿錡"
   },
   {
-    "id": 95,
+    "id": 96,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1140,7 +1152,7 @@
     "display_label": "五甲 16號 黃宥榛"
   },
   {
-    "id": 96,
+    "id": 97,
     "category": "grade5",
     "category_name": "五年甲班",
     "grade_num": 5,
@@ -1152,7 +1164,7 @@
     "display_label": "五甲 17號 李晨馨"
   },
   {
-    "id": 97,
+    "id": 98,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1164,7 +1176,7 @@
     "display_label": "六甲 01號 黃振宸"
   },
   {
-    "id": 98,
+    "id": 99,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1176,7 +1188,7 @@
     "display_label": "六甲 02號 黃明哲"
   },
   {
-    "id": 99,
+    "id": 100,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1188,7 +1200,7 @@
     "display_label": "六甲 03號 黃睿澄"
   },
   {
-    "id": 100,
+    "id": 101,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1200,7 +1212,7 @@
     "display_label": "六甲 04號 郭韋辰"
   },
   {
-    "id": 101,
+    "id": 102,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1212,7 +1224,7 @@
     "display_label": "六甲 05號 方晨宇"
   },
   {
-    "id": 102,
+    "id": 103,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1224,7 +1236,7 @@
     "display_label": "六甲 06號 陳駿鈜"
   },
   {
-    "id": 103,
+    "id": 104,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1236,7 +1248,7 @@
     "display_label": "六甲 07號 施竑群"
   },
   {
-    "id": 104,
+    "id": 105,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1248,7 +1260,7 @@
     "display_label": "六甲 08號 黃若驊"
   },
   {
-    "id": 105,
+    "id": 106,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1260,7 +1272,7 @@
     "display_label": "六甲 09號 李順興"
   },
   {
-    "id": 106,
+    "id": 107,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1272,7 +1284,7 @@
     "display_label": "六甲 10號 李帷雍"
   },
   {
-    "id": 107,
+    "id": 108,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1284,7 +1296,7 @@
     "display_label": "六甲 11號 吳宜樂"
   },
   {
-    "id": 108,
+    "id": 109,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1296,7 +1308,7 @@
     "display_label": "六甲 12號 顏儀芳"
   },
   {
-    "id": 109,
+    "id": 110,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1308,7 +1320,7 @@
     "display_label": "六甲 13號 黃品璇"
   },
   {
-    "id": 110,
+    "id": 111,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1320,7 +1332,7 @@
     "display_label": "六甲 14號 陳品甯"
   },
   {
-    "id": 111,
+    "id": 112,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1332,7 +1344,7 @@
     "display_label": "六甲 15號 林勤容"
   },
   {
-    "id": 112,
+    "id": 113,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1344,7 +1356,7 @@
     "display_label": "六甲 16號 黃婕洺"
   },
   {
-    "id": 113,
+    "id": 114,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1356,7 +1368,7 @@
     "display_label": "六甲 17號 羅苡芸"
   },
   {
-    "id": 114,
+    "id": 115,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1368,7 +1380,7 @@
     "display_label": "六甲 18號 劉雯玲"
   },
   {
-    "id": 115,
+    "id": 116,
     "category": "grade6",
     "category_name": "六年甲班",
     "grade_num": 6,
@@ -1380,7 +1392,7 @@
     "display_label": "六甲 19號 戴瑋辰"
   },
   {
-    "id": 116,
+    "id": 117,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1392,7 +1404,7 @@
     "display_label": "教職員 校長 吳宜蓁"
   },
   {
-    "id": 117,
+    "id": 118,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1404,7 +1416,7 @@
     "display_label": "教職員 教導主任 為秀麗"
   },
   {
-    "id": 118,
+    "id": 119,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1416,7 +1428,7 @@
     "display_label": "教職員 總務主任 陳建榮"
   },
   {
-    "id": 119,
+    "id": 120,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1428,7 +1440,7 @@
     "display_label": "教職員 人事主任 林佩君"
   },
   {
-    "id": 120,
+    "id": 121,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1440,7 +1452,7 @@
     "display_label": "教職員 會計主任 汪淑慧"
   },
   {
-    "id": 121,
+    "id": 122,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1452,7 +1464,7 @@
     "display_label": "教職員 教務組長 林承翰"
   },
   {
-    "id": 122,
+    "id": 123,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1464,7 +1476,7 @@
     "display_label": "教職員 學務組長 李宗修"
   },
   {
-    "id": 123,
+    "id": 124,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1476,7 +1488,7 @@
     "display_label": "教職員 事務組長 曾鈺真"
   },
   {
-    "id": 124,
+    "id": 125,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1488,7 +1500,7 @@
     "display_label": "教職員 護理師 黃千芳"
   },
   {
-    "id": 125,
+    "id": 126,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1500,7 +1512,7 @@
     "display_label": "教職員 六甲導師 楊詒茹"
   },
   {
-    "id": 126,
+    "id": 127,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1512,7 +1524,7 @@
     "display_label": "教職員 五甲導師 蔡武憲"
   },
   {
-    "id": 127,
+    "id": 128,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1524,7 +1536,7 @@
     "display_label": "教職員 四甲導師 施喬恩"
   },
   {
-    "id": 128,
+    "id": 129,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1536,7 +1548,7 @@
     "display_label": "教職員 三甲導師 鄭潔"
   },
   {
-    "id": 129,
+    "id": 130,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1548,7 +1560,7 @@
     "display_label": "教職員 二甲導師 黃美雅"
   },
   {
-    "id": 130,
+    "id": 131,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1560,7 +1572,7 @@
     "display_label": "教職員 一甲導師 徐敏瓊"
   },
   {
-    "id": 131,
+    "id": 132,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1572,7 +1584,7 @@
     "display_label": "教職員 科任教師 羅珮華"
   },
   {
-    "id": 132,
+    "id": 133,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1584,7 +1596,7 @@
     "display_label": "教職員 資源班 周婉琳"
   },
   {
-    "id": 133,
+    "id": 134,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1596,7 +1608,7 @@
     "display_label": "教職員 星星班主任 許靖昀"
   },
   {
-    "id": 134,
+    "id": 135,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1608,7 +1620,7 @@
     "display_label": "教職員 導師 莊雅筑"
   },
   {
-    "id": 135,
+    "id": 136,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1620,7 +1632,7 @@
     "display_label": "教職員 教保員 黃筱筠"
   },
   {
-    "id": 136,
+    "id": 137,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1632,7 +1644,7 @@
     "display_label": "教職員 加置人力教保員 林杏華"
   },
   {
-    "id": 137,
+    "id": 138,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1644,7 +1656,7 @@
     "display_label": "教職員 幼兒園廚工 楊秀珍"
   },
   {
-    "id": 138,
+    "id": 139,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1656,7 +1668,7 @@
     "display_label": "教職員 警衛 楊宗朋"
   },
   {
-    "id": 139,
+    "id": 140,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1668,7 +1680,7 @@
     "display_label": "教職員 警衛 李枝香"
   },
   {
-    "id": 140,
+    "id": 141,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1680,7 +1692,7 @@
     "display_label": "教職員 課輔班教師 張惠華"
   },
   {
-    "id": 141,
+    "id": 142,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1692,7 +1704,7 @@
     "display_label": "教職員 課輔班教師 翁佳淇"
   },
   {
-    "id": 142,
+    "id": 143,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1704,7 +1716,7 @@
     "display_label": "教職員 課輔班教師 周家妤"
   },
   {
-    "id": 143,
+    "id": 144,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1716,7 +1728,7 @@
     "display_label": "教職員 金獅陣教練 黃水樹"
   },
   {
-    "id": 144,
+    "id": 145,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1728,7 +1740,7 @@
     "display_label": "教職員 音樂老師 陳孟菱"
   },
   {
-    "id": 145,
+    "id": 146,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1740,7 +1752,7 @@
     "display_label": "教職員 校園大姊 吳雪如"
   },
   {
-    "id": 146,
+    "id": 147,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1752,7 +1764,7 @@
     "display_label": "教職員 實習老師 林立樺"
   },
   {
-    "id": 147,
+    "id": 148,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1764,7 +1776,7 @@
     "display_label": "教職員 本土語老師 魏仲偉"
   },
   {
-    "id": 148,
+    "id": 149,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1776,7 +1788,7 @@
     "display_label": "教職員 美勞老師 王琮雅"
   },
   {
-    "id": 149,
+    "id": 150,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1788,7 +1800,7 @@
     "display_label": "教職員 舞蹈老師 侯庭慧"
   },
   {
-    "id": 150,
+    "id": 151,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1800,7 +1812,7 @@
     "display_label": "教職員 跳鼓陣教練 蔡佩紋"
   },
   {
-    "id": 151,
+    "id": 152,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1812,7 +1824,7 @@
     "display_label": "教職員 特教助理 蔡招治"
   },
   {
-    "id": 152,
+    "id": 153,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1824,7 +1836,7 @@
     "display_label": "教職員 特教助理 洪美娟"
   },
   {
-    "id": 153,
+    "id": 154,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
@@ -1836,7 +1848,7 @@
     "display_label": "教職員 特教助理 鄭育姍"
   },
   {
-    "id": 154,
+    "id": 155,
     "category": "staff",
     "category_name": "教職員工",
     "grade_num": 99,
