@@ -471,7 +471,7 @@ function fastLocalParse(text) {
   }
 
   // B. 團體賽事與慢跑項目匹配（支援直接報分/人數 或 名次登記，優先於個人短跑）
-  if (/躲避球|拔河|接力|趣味競賽|蟲蟲危機|彩虹危機|慢跑|大隊接力/.test(text)) {
+  if (/躲避球|拔河|接力|趣味競賽|蟲蟲危機|彩虹危機|慢跑|大隊接力|親子趣味|協力運球|半管/.test(text)) {
     let event = 'dodge';
     if (/慢跑/.test(text)) {
       if (/低|[一二12]年級/.test(text)) event = 'runLow';
@@ -484,6 +484,8 @@ function fastLocalParse(text) {
     } else if (/接力/.test(text)) {
       if (/高|[四五六456]年級/.test(text)) event = 'relayHigh';
       else event = 'relayLow';
+    } else if (/親子|協力運球|半管/.test(text)) {
+      event = 'parentFun';
     } else if (/蟲蟲|彩虹|趣味/.test(text)) {
       event = 'rainbow';
     } else if (/躲避球/.test(text)) {
@@ -685,7 +687,8 @@ function callGeminiParser(userText, userId) {
   - 'runHigh' (校園慢跑高年級組)
   - 'tugLow' (拔河賽一二三年級組)
   - 'tugHigh' (拔河賽四五六年級組)
-  - 'rainbow' (趣味競賽蟲蟲危機)
+  - 'rainbow' (趣味競賽蟲蟲危機全員賽)
+  - 'parentFun' (國小部親子趣味賽協力運球)
   - 'relayLow' (大隊接力一二三年級組)
   - 'relayHigh' (大隊接力四五六年級組)
   輸出欄位可為：
@@ -1018,7 +1021,8 @@ function ensureSheetHeaders(ss) {
       ['12/01 (二)', '校園慢跑-高年級800m(6分內)', 'runHigh', 5, 4, 6, '紅6人、綠5人、藍4人達標(每人1分)', '大會裁判組', new Date()],
       ['12/05 (六)', '拔河賽-一二三年級組', 'tugLow', 8, 6, 4, '綠隊冠軍(+8)、藍隊亞軍(+6)、紅隊季軍(+4)', '大會裁判組', new Date()],
       ['12/05 (六)', '拔河賽-四五六年級組', 'tugHigh', 6, 4, 8, '紅隊冠軍(+8)、綠隊亞軍(+6)、藍隊季軍(+4)', '大會裁判組', new Date()],
-      ['12/05 (六)', '趣味競賽-蟲蟲危機', 'rainbow', 8, 16, 12, '藍隊冠軍(+16)、紅隊亞軍(+12)、綠隊季軍(+8)', '大會裁判組', new Date()],
+      ['12/05 (六)', '趣味競賽-蟲蟲危機(全員)', 'rainbow', 8, 16, 12, '藍隊冠軍(+16)、紅隊亞軍(+12)、綠隊季軍(+8)', '大會裁判組', new Date()],
+      ['12/05 (六)', '親子趣味賽-協力運球(國小)', 'parentFun', 8, 6, 4, '綠隊冠軍(+8)、藍隊亞軍(+6)、紅隊季軍(+4)', '大會裁判組', new Date()],
       ['12/05 (六)', '大隊接力-一二三年級組', 'relayLow', 6, 8, 4, '藍隊冠軍(+8)、綠隊亞軍(+6)、紅隊季軍(+4)', '大會裁判組', new Date()],
       ['12/05 (六)', '大隊接力-四五六年級組', 'relayHigh', 8, 4, 6, '綠隊冠軍(+8)、紅隊亞軍(+6)、藍隊季軍(+4)', '大會裁判組', new Date()]
     ];
