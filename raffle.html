@@ -153,7 +153,7 @@
         </div>
         <div>
           <div class="text-xs text-slate-400 font-bold">獎品募集總數</div>
-          <div class="text-2xl font-black text-slate-800" id="stat-total-prizes">109 份</div>
+          <div class="text-2xl font-black text-slate-800" id="stat-total-prizes">129 份</div>
         </div>
       </div>
 
@@ -196,12 +196,13 @@
         </h3>
         <p class="text-xs text-slate-500 font-medium">點擊任一照片可放大查看完整高清大圖 ｜ 即時標註「已領取 / 待領取」</p>
       </div>
-      <!-- 篩選獎項 -->
+      <!-- 篩選獎項 (方案A: 生活風格情境賞，不分等級) -->
       <div class="flex items-center gap-1.5 text-xs font-bold flex-wrap">
-        <button onclick="filterPrizeGrid('all')" class="prize-filter-btn active px-3 py-1.5 rounded-lg bg-red-600 text-white">全部獎項</button>
-        <button onclick="filterPrizeGrid('grand')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">特等獎</button>
-        <button onclick="filterPrizeGrid('first')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">頭獎</button>
-        <button onclick="filterPrizeGrid('second')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">貳獎/參獎</button>
+        <button onclick="filterPrizeGrid('all')" class="prize-filter-btn active px-3 py-1.5 rounded-lg bg-red-600 text-white shadow-sm transition">全部好禮 (129)</button>
+        <button onclick="filterPrizeGrid('soothing')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🌸 舒活療癒賞 (27)</button>
+        <button onclick="filterPrizeGrid('smart')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⚡ 風尚智能賞 (28)</button>
+        <button onclick="filterPrizeGrid('creative')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🎨 童趣創智賞 (8)</button>
+        <button onclick="filterPrizeGrid('living')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🍃 生活美學賞 (66)</button>
       </div>
     </div>
 
@@ -360,14 +361,14 @@
           </div>
         </div>
 
-        <!-- 獎項梯次與庫存篩選標籤 -->
+        <!-- 獎項分類與庫存篩選標籤 (方案A: 舒活/智能/童趣/美學) -->
         <div class="mb-3 flex flex-wrap items-center gap-1.5 text-xs font-bold">
           <button onclick="filterStationPrizes('all')" class="st-prize-pill active px-2.5 py-1 rounded-lg bg-red-600 text-white transition">全部獎項</button>
           <button onclick="filterStationPrizes('available')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⚡ 尚有庫存</button>
-          <button onclick="filterStationPrizes('stage1')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">第1階段:普獎</button>
-          <button onclick="filterStationPrizes('stage2')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">第2階段:趣味</button>
-          <button onclick="filterStationPrizes('stage3')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">第3階段:家電</button>
-          <button onclick="filterStationPrizes('stage4')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">第4階段:壓軸</button>
+          <button onclick="filterStationPrizes('soothing')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🌸 舒活療癒</button>
+          <button onclick="filterStationPrizes('smart')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⚡ 風尚智能</button>
+          <button onclick="filterStationPrizes('creative')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🎨 童趣創智</button>
+          <button onclick="filterStationPrizes('living')" class="st-prize-pill px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🍃 生活美學</button>
         </div>
 
         <!-- 獎項卡片網格 (Scrollable) -->
@@ -622,7 +623,7 @@
     const RAFFLE_EMAIL = 'raffle@nses-115.local';
     const MEMBERS_CACHE_KEY = 'NANXING_RAFFLE_MEMBERS_CACHE_V1';
 
-    const DEFAULT_PRIZES = [{"id": "p01", "tier": "grand", "tier_name": "特獎", "name": "高級直立式電風扇", "total": 2, "remaining": 2, "image": "images/raffle/高級直立式電風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 4}, {"id": "p02", "tier": "grand", "tier_name": "特獎", "name": "智慧感應式垃圾桶", "total": 1, "remaining": 1, "image": "images/raffle/智慧感應式垃圾桶.jpg", "unit": "台", "icon": "fa-trash-can", "stage": 4}, {"id": "p03", "tier": "first", "tier_name": "頭獎", "name": "彼得兔不鏽鋼保溫杯", "total": 2, "remaining": 2, "image": "images/raffle/彼得兔不鏽鋼保溫杯.jpg", "unit": "個", "icon": "fa-mug-hot", "stage": 4}, {"id": "p04", "tier": "first", "tier_name": "頭獎", "name": "超萌水豚造型後背包", "total": 1, "remaining": 1, "image": "images/raffle/超萌水豚造型後背包.jpg", "unit": "個", "icon": "fa-bag-shopping", "stage": 4}, {"id": "p05", "tier": "first", "tier_name": "頭獎", "name": "多功能減壓實用後背包", "total": 1, "remaining": 1, "image": "images/raffle/多功能減壓實用後背包.jpg", "unit": "個", "icon": "fa-briefcase", "stage": 4}, {"id": "p06", "tier": "second", "tier_name": "貳獎", "name": "蠟筆小新餐具餐盒套裝組", "total": 1, "remaining": 1, "image": "images/raffle/蠟筆小新餐具餐盒套裝組.jpg", "unit": "組", "icon": "fa-utensils", "stage": 4}, {"id": "p07", "tier": "second", "tier_name": "貳獎", "name": "精選水果刀具組", "total": 1, "remaining": 1, "image": "images/raffle/精選水果刀具組.jpg", "unit": "套", "icon": "fa-kitchen-set", "stage": 3}, {"id": "p08", "tier": "second", "tier_name": "貳獎", "name": "方形親膚舒適大抱枕", "total": 1, "remaining": 1, "image": "images/raffle/方形親膚舒適大抱枕.jpg", "unit": "個", "icon": "fa-couch", "stage": 2}, {"id": "p09", "tier": "second", "tier_name": "貳獎", "name": "長形萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/長形萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2}, {"id": "p10", "tier": "second", "tier_name": "貳獎", "name": "短型萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/短型萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2}, {"id": "p11", "tier": "third", "tier_name": "參獎", "name": "Smartivity 木質益智拼組玩具", "total": 5, "remaining": 5, "image": "images/raffle/Smartivity 木質益智拼組玩具.jpg", "unit": "盒", "icon": "fa-puzzle-piece", "stage": 3}, {"id": "p12", "tier": "third", "tier_name": "參獎", "name": "Panasonic 負離子吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Panasonic吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3}, {"id": "p13", "tier": "third", "tier_name": "參獎", "name": "Kinyo 大風量吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Kinyo吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3}, {"id": "p14", "tier": "third", "tier_name": "參獎", "name": "迷你型便攜旅行吹風機", "total": 5, "remaining": 5, "image": "images/raffle/迷你型便攜旅行吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3}, {"id": "p15", "tier": "lucky", "tier_name": "幸運獎", "name": "隨身手持小風扇", "total": 10, "remaining": 10, "image": "images/raffle/隨身手持小風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 2}, {"id": "p16", "tier": "lucky", "tier_name": "幸運獎", "name": "台灣優質在地好米 (3kg)", "total": 5, "remaining": 5, "image": "images/raffle/台灣優質在地好米 (3kg).jpg", "unit": "包", "icon": "fa-bowl-rice", "stage": 2}, {"id": "p17", "tier": "general", "tier_name": "普獎", "name": "典雅美型面紙盒", "total": 30, "remaining": 30, "image": "images/raffle/典雅美型面紙盒.jpg", "unit": "個", "icon": "fa-box-open", "stage": 1}, {"id": "p18", "tier": "general", "tier_name": "普獎", "name": "居家優雅防水桌巾", "total": 30, "remaining": 30, "image": "images/raffle/居家優雅防水桌巾.jpg", "unit": "條", "icon": "fa-table-cells", "stage": 1}];
+    const DEFAULT_PRIZES = [{"id": "p01", "tier": "smart", "tier_name": "風尚智能賞", "name": "高級直立式電風扇", "total": 2, "remaining": 2, "image": "images/raffle/高級直立式電風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 4}, {"id": "p02", "tier": "smart", "tier_name": "風尚智能賞", "name": "智慧感應式垃圾桶", "total": 1, "remaining": 1, "image": "images/raffle/智慧感應式垃圾桶.jpg", "unit": "台", "icon": "fa-trash-can", "stage": 4}, {"id": "p03", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "彼得兔不鏽鋼保溫杯", "total": 2, "remaining": 2, "image": "images/raffle/彼得兔不鏽鋼保溫杯.jpg", "unit": "個", "icon": "fa-mug-hot", "stage": 3}, {"id": "p04", "tier": "creative", "tier_name": "童趣創智賞", "name": "超萌水豚造型後背包", "total": 1, "remaining": 1, "image": "images/raffle/超萌水豚造型後背包.jpg", "unit": "個", "icon": "fa-bag-shopping", "stage": 4}, {"id": "p05", "tier": "creative", "tier_name": "童趣創智賞", "name": "多功能減壓實用後背包", "total": 1, "remaining": 1, "image": "images/raffle/多功能減壓實用後背包.jpg", "unit": "個", "icon": "fa-briefcase", "stage": 4}, {"id": "p06", "tier": "creative", "tier_name": "童趣創智賞", "name": "蠟筆小新餐具餐盒套裝組", "total": 1, "remaining": 1, "image": "images/raffle/蠟筆小新餐具餐盒套裝組.jpg", "unit": "組", "icon": "fa-utensils", "stage": 3}, {"id": "p07", "tier": "living", "tier_name": "生活美學賞", "name": "精選水果刀具組", "total": 1, "remaining": 1, "image": "images/raffle/精選水果刀具組.jpg", "unit": "套", "icon": "fa-kitchen-set", "stage": 2}, {"id": "p08", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "方形親膚舒適大抱枕", "total": 1, "remaining": 1, "image": "images/raffle/方形親膚舒適大抱枕.jpg", "unit": "個", "icon": "fa-couch", "stage": 2}, {"id": "p09", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "長形萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/長形萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2}, {"id": "p10", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "短型萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/短型萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2}, {"id": "p11", "tier": "creative", "tier_name": "童趣創智賞", "name": "Smartivity 木質益智拼組玩具", "total": 5, "remaining": 5, "image": "images/raffle/Smartivity 木質益智拼組玩具.jpg", "unit": "盒", "icon": "fa-puzzle-piece", "stage": 3}, {"id": "p12", "tier": "smart", "tier_name": "風尚智能賞", "name": "Panasonic 負離子吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Panasonic吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3}, {"id": "p13", "tier": "smart", "tier_name": "風尚智能賞", "name": "Kinyo 大風量吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Kinyo吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3}, {"id": "p14", "tier": "smart", "tier_name": "風尚智能賞", "name": "迷你型便攜旅行吹風機", "total": 5, "remaining": 5, "image": "images/raffle/迷你型便攜旅行吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 2}, {"id": "p15", "tier": "smart", "tier_name": "風尚智能賞", "name": "隨身手持小風扇", "total": 10, "remaining": 10, "image": "images/raffle/隨身手持小風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 2}, {"id": "p16", "tier": "living", "tier_name": "生活美學賞", "name": "台灣優質在地好米 (3kg)", "total": 5, "remaining": 5, "image": "images/raffle/台灣優質在地好米 (3kg).jpg", "unit": "包", "icon": "fa-bowl-rice", "stage": 3}, {"id": "p17", "tier": "living", "tier_name": "生活美學賞", "name": "典雅美型面紙盒", "total": 30, "remaining": 30, "image": "images/raffle/典雅美型面紙盒.jpg", "unit": "個", "icon": "fa-box-open", "stage": 1}, {"id": "p18", "tier": "living", "tier_name": "生活美學賞", "name": "居家優雅防水桌巾", "total": 30, "remaining": 30, "image": "images/raffle/居家優雅防水桌巾.jpg", "unit": "條", "icon": "fa-table-cells", "stage": 1}, {"id": "p19", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "方形親膚小枕", "total": 20, "remaining": 20, "image": "images/raffle/方形親膚小枕.jpg", "unit": "個", "icon": "fa-couch", "stage": 1}];
 
     let baseMembers = [];
     let cloudGuests = [];
@@ -739,14 +740,7 @@
       }
 
       const current = available[currentPrompterIndex];
-      const stageNames = {
-        1: '階段 1：普獎暖場好禮',
-        2: '階段 2：趣味童心大獎',
-        3: '階段 3：實用生活家電',
-        4: '階段 4：閉幕特等壓軸'
-      };
-
-      document.getElementById('prompter-stage-label').textContent = `【${stageNames[current.stage] || '精選獎項'}】`;
+      document.getElementById('prompter-stage-label').textContent = `【${current.tier_name || '校慶精美好禮'}】`;
       document.getElementById('prompter-prize-name').textContent = current.name;
       document.getElementById('prompter-prize-stock').textContent = `剩 ${current.remaining} ${current.unit}`;
       document.getElementById('btn-lock-prize').classList.remove('hidden');
@@ -789,12 +783,8 @@
       container.innerHTML = '';
 
       let list = prizes;
-      if (currentPrizeTierFilter === 'grand') {
-        list = prizes.filter(p => p.tier === 'grand');
-      } else if (currentPrizeTierFilter === 'first') {
-        list = prizes.filter(p => p.tier === 'first');
-      } else if (currentPrizeTierFilter === 'second') {
-        list = prizes.filter(p => p.tier === 'second' || p.tier === 'third');
+      if (currentPrizeTierFilter && currentPrizeTierFilter !== 'all') {
+        list = prizes.filter(p => p.tier === currentPrizeTierFilter);
       }
 
       list.forEach(p => {
@@ -804,9 +794,10 @@
         }));
 
         let tierBadgeColor = 'bg-slate-100 text-slate-800 border-slate-200';
-        if (p.tier === 'grand') tierBadgeColor = 'bg-red-100 text-red-800 border-red-300';
-        if (p.tier === 'first') tierBadgeColor = 'bg-amber-100 text-amber-800 border-amber-300';
-        if (p.tier === 'second') tierBadgeColor = 'bg-emerald-100 text-emerald-800 border-emerald-300';
+        if (p.tier === 'soothing') tierBadgeColor = 'bg-rose-50 text-rose-700 border-rose-200';
+        else if (p.tier === 'smart') tierBadgeColor = 'bg-sky-50 text-sky-700 border-sky-200';
+        else if (p.tier === 'creative') tierBadgeColor = 'bg-amber-50 text-amber-800 border-amber-200';
+        else if (p.tier === 'living') tierBadgeColor = 'bg-emerald-50 text-emerald-800 border-emerald-200';
 
         const isDrawnOut = p.remaining <= 0;
 
@@ -1213,14 +1204,14 @@
       let list = prizes;
       if (currentPrizeFilter === 'available') {
         list = prizes.filter(p => p.remaining > 0);
-      } else if (currentPrizeFilter === 'stage1') {
-        list = prizes.filter(p => p.stage === 1);
-      } else if (currentPrizeFilter === 'stage2') {
-        list = prizes.filter(p => p.stage === 2);
-      } else if (currentPrizeFilter === 'stage3') {
-        list = prizes.filter(p => p.stage === 3);
-      } else if (currentPrizeFilter === 'stage4') {
-        list = prizes.filter(p => p.stage === 4);
+      } else if (currentPrizeFilter === 'soothing') {
+        list = prizes.filter(p => p.tier === 'soothing');
+      } else if (currentPrizeFilter === 'smart') {
+        list = prizes.filter(p => p.tier === 'smart');
+      } else if (currentPrizeFilter === 'creative') {
+        list = prizes.filter(p => p.tier === 'creative');
+      } else if (currentPrizeFilter === 'living') {
+        list = prizes.filter(p => p.tier === 'living');
       }
 
       list.forEach(p => {
@@ -1250,7 +1241,7 @@
                 <span>${p.name}</span>
                 ${isLocked ? '<span class="text-[9px] bg-amber-500 text-white px-1.5 py-0.2 rounded font-bold">連抽鎖定中</span>' : ''}
               </div>
-              <div class="text-[10px] text-slate-400">階段${p.stage} ｜ ${p.tier_name} ｜ 共 ${p.total} ${p.unit}</div>
+              <div class="text-[10px] text-slate-400 font-medium"><span class="font-bold text-slate-600">${p.tier_name}</span> ｜ 共 ${p.total} ${p.unit}</div>
             </div>
           </div>
           <div class="text-right flex flex-col items-end gap-1">
