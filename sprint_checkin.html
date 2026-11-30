@@ -442,8 +442,8 @@
         <button type="button" id="print-all-btn"
           class="w-full p-3.5 bg-rose-50 hover:bg-rose-100 border-2 border-rose-200 rounded-2xl text-left flex items-center justify-between gap-3 transition cursor-pointer">
           <div>
-            <div class="text-sm font-black text-rose-950">🖨️ 列印 / 存成 PDF（全部 6 個組別）</div>
-            <div class="text-xs text-rose-700 font-medium mt-0.5">A4 自動分組換頁，含跑道 1～5、年級、隊別與最新成績</div>
+            <div class="text-sm font-black text-rose-950">🖨️ 列印 / 存成 PDF（全部 7 個組別）</div>
+            <div class="text-xs text-rose-700 font-medium mt-0.5">A4 自動分組換頁，含幼兒園 4 組及國小 6 組完整名單</div>
           </div>
           <i class="fa-solid fa-chevron-right text-rose-500" aria-hidden="true"></i>
         </button>
@@ -565,8 +565,18 @@
       red: { label: '紅隊', badge: 'bg-rose-100 text-rose-800 border-rose-300', dot: 'bg-rose-500' },
       green: { label: '綠隊', badge: 'bg-emerald-100 text-emerald-800 border-emerald-300', dot: 'bg-emerald-500' },
       blue: { label: '藍隊', badge: 'bg-blue-100 text-blue-800 border-blue-300', dot: 'bg-blue-500' },
+      kindergarten: { label: '星星班體驗組', badge: 'bg-amber-100 text-amber-900 border-amber-300', dot: 'bg-amber-500' },
       pending: { label: '隊別待確認', badge: 'bg-slate-100 text-slate-700 border-slate-300', dot: 'bg-slate-400' }
     };
+
+    function formatLaneGrade(lane) {
+      return lane.gradeLabel || `${lane.grade}年${lane.class}班`;
+    }
+
+    function formatShortGrade(lane) {
+      if (lane.gradeLabel) return lane.gradeLabel.replace('星星班・', '');
+      return `${lane.grade}甲`;
+    }
 
     let SPRINT_DIVISIONS = [];
     let unsubHeats = null;
@@ -932,7 +942,7 @@
                     status === 'absent' ? 'line-through text-slate-500' : 'text-slate-900'
                   }">${lane.name}</span>
                   <span class="px-2 py-0.5 bg-slate-100 text-slate-700 border border-slate-200 rounded-md text-xs font-black">
-                    ${lane.grade}年${lane.class}班
+                    ${formatLaneGrade(lane)}
                   </span>
                 </div>
 
@@ -972,7 +982,11 @@
             </div>
           </div>
 
-          ${state.scoreMode ? `
+          ${state.scoreMode ? (div.isExhibition ? `
+            <div class="mt-2.5 pt-2 border-t border-slate-200/80 text-xs font-bold text-amber-800">
+              🌱 幼兒園趣味體驗跑：免計時、不計名次，全員快樂完賽！
+            </div>
+          ` : `
             <div class="mt-3 pt-2.5 border-t border-slate-200/80 flex items-center justify-between gap-3">
               <label for="time-${key}" class="text-xs font-bold text-slate-700 whitespace-nowrap">
                 ⏱️ 計時成績（秒）：<span data-absent-note ${status === 'absent' ? '' : 'hidden'} class="text-rose-600">(已標記缺席)</span>
@@ -987,7 +1001,7 @@
                 <span class="text-xs font-bold text-slate-500">秒</span>
               </div>
             </div>
-          ` : ''}
+          `) : ''}
         `;
 
         container.appendChild(card);
@@ -1123,10 +1137,14 @@
     function renderDivisionRanking() {
       if (SPRINT_DIVISIONS.length === 0) return;
       const div = SPRINT_DIVISIONS[state.divisionIndex];
+      const card = document.getElementById('division-ranking-card');
+      if (div.isExhibition) {
+        card.hidden = true;
+        return;
+      }
       const groupCode = GROUP_CODE_MAP[div.id];
       const pubDoc = state.publicDocs[groupCode];
 
-      const card = document.getElementById('division-ranking-card');
       const listEl = document.getElementById('ranking-list');
       const badgeEl = document.getElementById('publish-status-badge');
       const unpubBtn = document.getElementById('unpublish-top3-btn');
@@ -1295,7 +1313,7 @@
         div.heats.forEach((heat, hIdx) => {
           heat.lanes.forEach(lane => {
             if (!lane.name) return;
-            const hay = `${lane.name} ${lane.grade}年級 ${lane.grade}甲 ${div.name} ${TEAM_META[lane.team]?.label || ''}`;
+            const hay = `${lane.name} ${lane.gradeLabel || ''} ${lane.grade}年級 ${lane.grade}甲 ${div.name} ${TEAM_META[lane.team]?.label || ''}`;
             if (hay.includes(q)) matches.push({ div, dIdx, heat, hIdx, lane });
           });
         });
@@ -1314,7 +1332,7 @@
             class="w-full px-3.5 py-2.5 text-left hover:bg-rose-50 flex items-center justify-between gap-2 cursor-pointer transition">
             <div>
               <span class="text-sm font-black text-slate-900">${m.lane.name}</span>
-              <span class="text-xs font-bold text-slate-500 ml-1">${m.lane.grade}年${m.lane.class}班 • ${teamInfo.label}</span>
+              <span class="text-xs font-bold text-slate-500 ml-1">${formatLaneGrade(m.lane)} • ${teamInfo.label}</span>
             </div>
             <span class="text-xs font-black text-rose-700 bg-rose-50 px-2 py-1 rounded-lg whitespace-nowrap">
               ${m.div.shortName} ${m.heat.label} 第${m.lane.lane}道
@@ -1341,7 +1359,8 @@
         : SPRINT_DIVISIONS;
 
       return targetDivs.map(div => {
-        const top3 = computeDivisionTop3(div);
+        const isExh = Boolean(div.isExhibition);
+        const top3 = isExh ? [] : computeDivisionTop3(div);
         const heatsHtml = div.heats.map(heat => {
           const runnerCells = heat.lanes.map(l => {
             if (!l.name) return `<td style="color:#94a3b8;font-size:9pt;">（空跑道）</td>`;
@@ -1352,7 +1371,7 @@
             return `
               <td>
                 <div style="font-size:12pt;font-weight:900;color:#0f172a;">${l.name}</div>
-                <div style="font-size:8.5pt;color:#475569;margin-top:2px;">${l.grade}甲｜${teamName}</div>
+                <div style="font-size:8.5pt;color:#475569;margin-top:2px;">${formatShortGrade(l)}｜${teamName}</div>
                 <div style="font-size:8pt;color:#334155;margin-top:2px;">${statusText}</div>
               </td>
             `;
@@ -1385,7 +1404,7 @@
                         const statusText = st === 'checked' ? '☑已到' : (st === 'absent' ? '☒缺席' : '□到 □缺');
                         return `<td style="border:1px solid #000;text-align:center;padding:5px 3px;">
                           <div style="font-size:12pt;font-weight:bold;">${l.name}</div>
-                          <div style="font-size:8.5pt;color:#444;">${l.grade}甲｜${teamName}</div>
+                          <div style="font-size:8.5pt;color:#444;">${formatShortGrade(l)}｜${teamName}</div>
                           <div style="font-size:8pt;">${statusText}</div>
                         </td>`;
                       }).join('')
@@ -1393,7 +1412,7 @@
                   }
                 </tr>
                 <tr class="print-score-row">
-                  <td class="print-heat-label" style="${forWord ? 'background:#f1f5f9;font-weight:bold;border:1px solid #000;text-align:center;height:32px;' : ''}">成績 / 名次</td>
+                  <td class="print-heat-label" style="${forWord ? 'background:#f1f5f9;font-weight:bold;border:1px solid #000;text-align:center;height:32px;' : ''}">${isExh ? '完賽 / 備註' : '成績 / 名次'}</td>
                   ${forWord
                     ? heat.lanes.map(l => {
                         if (!l.name) return `<td style="border:1px solid #000;height:32px;"></td>`;
@@ -1417,18 +1436,26 @@
               <div style="font-size:15pt;font-weight:900;letter-spacing:1px;">臺南市安南區南興國民小學 115學年度校慶運動大會</div>
               <div style="font-size:13pt;font-weight:800;margin-top:2px;">個人短跑徑賽檢錄暨成績登記表 — 【${div.name}（${div.distance}）】</div>
               <div style="font-size:9.5pt;color:#334155;margin-top:2px;">
-                年級對象：${div.grades} ｜ 賽程時間：115年12月5日 09:25～10:00 ｜ 計時決賽（跨組擇優錄取前 3 名）
+                對象：${div.grades} ｜ 賽程時間：115年12月5日 09:25～10:00 ｜ ${isExh ? '趣味體驗跑（不計名次・全員完賽鼓勵）' : '計時決賽（跨組擇優錄取前 3 名）'}
               </div>
             </div>
             ${heatsHtml}
             <div style="border:1.5px solid #1e293b;padding:8px 10px;margin-top:8px;font-size:10pt;line-height:1.8;">
-              <div><strong>🏆 本組別跨組計時決賽錄取前 3 名（供頒獎組核對）：</strong></div>
-              <div>🥇 第 1 名：${fmtTop(top3[0])}　🥈 第 2 名：${fmtTop(top3[1])}</div>
-              <div>🥉 第 3 名：${fmtTop(top3[2])}</div>
-              <div style="margin-top:6px;display:flex;justify-content:space-between;">
-                <span>起點檢錄裁判簽名：____________________</span>
-                <span>終點計時裁判簽名：____________________</span>
-              </div>
+              ${isExh ? `
+                <div><strong>🌱 幼兒園趣味體驗跑備註：</strong>本組不進行名次競賽與頒發獎牌，全員完賽即獲大會熱情鼓勵與點心好禮！</div>
+                <div style="margin-top:6px;display:flex;justify-content:space-between;">
+                  <span>起點檢錄裁判簽名：____________________</span>
+                  <span>星星班帶班教師簽名：____________________</span>
+                </div>
+              ` : `
+                <div><strong>🏆 本組別跨組計時決賽錄取前 3 名（供頒獎組核對）：</strong></div>
+                <div>🥇 第 1 名：${fmtTop(top3[0])}　🥈 第 2 名：${fmtTop(top3[1])}</div>
+                <div>🥉 第 3 名：${fmtTop(top3[2])}</div>
+                <div style="margin-top:6px;display:flex;justify-content:space-between;">
+                  <span>起點檢錄裁判簽名：____________________</span>
+                  <span>終點計時裁判簽名：____________________</span>
+                </div>
+              `}
             </div>
           </div>
         `;
@@ -1486,8 +1513,9 @@
             const teamName = TEAM_META[lane.team]?.label || '';
             rows.push([
               div.name, div.distance, heat.label, `跑道${lane.lane}`,
-              lane.name, `${lane.grade}年級`, `${lane.class}班`, teamName,
-              statusLabel[st] || '待檢錄', t, '', lane.note || ''
+              lane.name, lane.gradeLabel ? lane.gradeLabel.replace('星星班・', '') : `${lane.grade}年級`,
+              lane.gradeLabel ? '星星班' : `${lane.class}班`, teamName,
+              statusLabel[st] || '待檢錄', t, div.isExhibition ? '體驗組不計名次' : '', lane.note || ''
             ]);
           });
         });
@@ -1712,7 +1740,7 @@
           state.divisionIndex -= 1;
           state.heatIndex = SPRINT_DIVISIONS[state.divisionIndex].heats.length - 1;
           saveUiPrefs();
-          renderAll();
+          renderAll(null, true);
         }
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
@@ -1725,7 +1753,7 @@
           state.divisionIndex += 1;
           state.heatIndex = 0;
           saveUiPrefs();
-          renderAll();
+          renderAll(null, true);
         }
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
@@ -1762,15 +1790,17 @@
           const tasks = [];
           SPRINT_DIVISIONS.forEach(div => {
             const gCode = GROUP_CODE_MAP[div.id];
-            tasks.push(setDoc(doc(db, 'sprint_public', gCode), {
-              groupCode: gCode,
-              published: false,
-              gold: '決賽待公布',
-              silver: '決賽待公布',
-              bronze: '決賽待公布',
-              top3: [],
-              updatedAt: nowMs
-            }));
+            if (gCode) {
+              tasks.push(setDoc(doc(db, 'sprint_public', gCode), {
+                groupCode: gCode,
+                published: false,
+                gold: '決賽待公布',
+                silver: '決賽待公布',
+                bronze: '決賽待公布',
+                top3: [],
+                updatedAt: nowMs
+              }));
+            }
             div.heats.forEach(heat => {
               const lanesMap = {};
               heat.lanes.forEach(l => {
