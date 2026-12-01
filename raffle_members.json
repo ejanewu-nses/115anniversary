@@ -1398,10 +1398,10 @@
     "grade_num": 99,
     "seat": 1,
     "seat_str": "T01",
-    "name": "吳宜蓁",
+    "name": "韋秀麗",
     "role": "教職員",
-    "title": "校長",
-    "display_label": "教職員 校長 吳宜蓁"
+    "title": "教導主任",
+    "display_label": "教職員 教導主任 韋秀麗"
   },
   {
     "id": 118,
@@ -1410,10 +1410,10 @@
     "grade_num": 99,
     "seat": 2,
     "seat_str": "T02",
-    "name": "為秀麗",
+    "name": "陳建榮",
     "role": "教職員",
-    "title": "教導主任",
-    "display_label": "教職員 教導主任 為秀麗"
+    "title": "總務主任",
+    "display_label": "教職員 總務主任 陳建榮"
   },
   {
     "id": 119,
@@ -1422,10 +1422,10 @@
     "grade_num": 99,
     "seat": 3,
     "seat_str": "T03",
-    "name": "陳建榮",
+    "name": "林佩君",
     "role": "教職員",
-    "title": "總務主任",
-    "display_label": "教職員 總務主任 陳建榮"
+    "title": "人事主任",
+    "display_label": "教職員 人事主任 林佩君"
   },
   {
     "id": 120,
@@ -1434,10 +1434,10 @@
     "grade_num": 99,
     "seat": 4,
     "seat_str": "T04",
-    "name": "林佩君",
+    "name": "汪淑慧",
     "role": "教職員",
-    "title": "人事主任",
-    "display_label": "教職員 人事主任 林佩君"
+    "title": "會計主任",
+    "display_label": "教職員 會計主任 汪淑慧"
   },
   {
     "id": 121,
@@ -1446,10 +1446,10 @@
     "grade_num": 99,
     "seat": 5,
     "seat_str": "T05",
-    "name": "汪淑慧",
+    "name": "林承翰",
     "role": "教職員",
-    "title": "會計主任",
-    "display_label": "教職員 會計主任 汪淑慧"
+    "title": "教務組長",
+    "display_label": "教職員 教務組長 林承翰"
   },
   {
     "id": 122,
@@ -1458,10 +1458,10 @@
     "grade_num": 99,
     "seat": 6,
     "seat_str": "T06",
-    "name": "林承翰",
+    "name": "李宗修",
     "role": "教職員",
-    "title": "教務組長",
-    "display_label": "教職員 教務組長 林承翰"
+    "title": "學務組長",
+    "display_label": "教職員 學務組長 李宗修"
   },
   {
     "id": 123,
@@ -1470,10 +1470,10 @@
     "grade_num": 99,
     "seat": 7,
     "seat_str": "T07",
-    "name": "李宗修",
+    "name": "曾鈺真",
     "role": "教職員",
-    "title": "學務組長",
-    "display_label": "教職員 學務組長 李宗修"
+    "title": "事務組長",
+    "display_label": "教職員 事務組長 曾鈺真"
   },
   {
     "id": 124,
@@ -1482,10 +1482,10 @@
     "grade_num": 99,
     "seat": 8,
     "seat_str": "T08",
-    "name": "曾鈺真",
+    "name": "黃千芳",
     "role": "教職員",
-    "title": "事務組長",
-    "display_label": "教職員 事務組長 曾鈺真"
+    "title": "護理師",
+    "display_label": "教職員 護理師 黃千芳"
   },
   {
     "id": 125,
@@ -1494,10 +1494,10 @@
     "grade_num": 99,
     "seat": 9,
     "seat_str": "T09",
-    "name": "黃千芳",
+    "name": "楊詒茹",
     "role": "教職員",
-    "title": "護理師",
-    "display_label": "教職員 護理師 黃千芳"
+    "title": "六甲導師",
+    "display_label": "教職員 六甲導師 楊詒茹"
   },
   {
     "id": 126,
@@ -1506,10 +1506,10 @@
     "grade_num": 99,
     "seat": 10,
     "seat_str": "T10",
-    "name": "楊詒茹",
+    "name": "蔡武憲",
     "role": "教職員",
-    "title": "六甲導師",
-    "display_label": "教職員 六甲導師 楊詒茹"
+    "title": "五甲導師",
+    "display_label": "教職員 五甲導師 蔡武憲"
   },
   {
     "id": 127,
@@ -1518,10 +1518,10 @@
     "grade_num": 99,
     "seat": 11,
     "seat_str": "T11",
-    "name": "蔡武憲",
+    "name": "施喬恩",
     "role": "教職員",
-    "title": "五甲導師",
-    "display_label": "教職員 五甲導師 蔡武憲"
+    "title": "四甲導師",
+    "display_label": "教職員 四甲導師 施喬恩"
   },
   {
     "id": 128,
@@ -1530,10 +1530,10 @@
     "grade_num": 99,
     "seat": 12,
     "seat_str": "T12",
-    "name": "施喬恩",
+    "name": "鄭潔",
     "role": "教職員",
-    "title": "四甲導師",
-    "display_label": "教職員 四甲導師 施喬恩"
+    "title": "三甲導師",
+    "display_label": "教職員 三甲導師 鄭潔"
   },
   {
     "id": 129,
@@ -1542,10 +1542,10 @@
     "grade_num": 99,
     "seat": 13,
     "seat_str": "T13",
-    "name": "鄭潔",
+    "name": "黃美雅",
     "role": "教職員",
-    "title": "三甲導師",
-    "display_label": "教職員 三甲導師 鄭潔"
+    "title": "二甲導師",
+    "display_label": "教職員 二甲導師 黃美雅"
   },
   {
     "id": 130,
@@ -1554,10 +1554,10 @@
     "grade_num": 99,
     "seat": 14,
     "seat_str": "T14",
-    "name": "黃美雅",
+    "name": "徐敏瓊",
     "role": "教職員",
-    "title": "二甲導師",
-    "display_label": "教職員 二甲導師 黃美雅"
+    "title": "一甲導師",
+    "display_label": "教職員 一甲導師 徐敏瓊"
   },
   {
     "id": 131,
@@ -1566,10 +1566,10 @@
     "grade_num": 99,
     "seat": 15,
     "seat_str": "T15",
-    "name": "徐敏瓊",
+    "name": "羅珮華",
     "role": "教職員",
-    "title": "一甲導師",
-    "display_label": "教職員 一甲導師 徐敏瓊"
+    "title": "科任教師",
+    "display_label": "教職員 科任教師 羅珮華"
   },
   {
     "id": 132,
@@ -1578,10 +1578,10 @@
     "grade_num": 99,
     "seat": 16,
     "seat_str": "T16",
-    "name": "羅珮華",
+    "name": "周婉琳",
     "role": "教職員",
-    "title": "科任教師",
-    "display_label": "教職員 科任教師 羅珮華"
+    "title": "資源班",
+    "display_label": "教職員 資源班 周婉琳"
   },
   {
     "id": 133,
@@ -1590,10 +1590,10 @@
     "grade_num": 99,
     "seat": 17,
     "seat_str": "T17",
-    "name": "周婉琳",
+    "name": "許靖昀",
     "role": "教職員",
-    "title": "資源班",
-    "display_label": "教職員 資源班 周婉琳"
+    "title": "幼兒園主任",
+    "display_label": "教職員 幼兒園主任 許靖昀"
   },
   {
     "id": 134,
@@ -1602,10 +1602,10 @@
     "grade_num": 99,
     "seat": 18,
     "seat_str": "T18",
-    "name": "許靖昀",
+    "name": "莊雅筑",
     "role": "教職員",
-    "title": "星星班主任",
-    "display_label": "教職員 星星班主任 許靖昀"
+    "title": "幼兒園老師",
+    "display_label": "教職員 幼兒園老師 莊雅筑"
   },
   {
     "id": 135,
@@ -1614,10 +1614,10 @@
     "grade_num": 99,
     "seat": 19,
     "seat_str": "T19",
-    "name": "莊雅筑",
+    "name": "黃筱筠",
     "role": "教職員",
-    "title": "導師",
-    "display_label": "教職員 導師 莊雅筑"
+    "title": "教保員老師",
+    "display_label": "教職員 教保員老師 黃筱筠"
   },
   {
     "id": 136,
@@ -1626,10 +1626,10 @@
     "grade_num": 99,
     "seat": 20,
     "seat_str": "T20",
-    "name": "黃筱筠",
+    "name": "林杏華",
     "role": "教職員",
-    "title": "教保員",
-    "display_label": "教職員 教保員 黃筱筠"
+    "title": "教保員老師",
+    "display_label": "教職員 教保員老師 林杏華"
   },
   {
     "id": 137,
@@ -1638,10 +1638,10 @@
     "grade_num": 99,
     "seat": 21,
     "seat_str": "T21",
-    "name": "林杏華",
+    "name": "楊秀珍",
     "role": "教職員",
-    "title": "加置人力教保員",
-    "display_label": "教職員 加置人力教保員 林杏華"
+    "title": "幼兒園廚工",
+    "display_label": "教職員 幼兒園廚工 楊秀珍"
   },
   {
     "id": 138,
@@ -1650,10 +1650,10 @@
     "grade_num": 99,
     "seat": 22,
     "seat_str": "T22",
-    "name": "楊秀珍",
+    "name": "楊宗朋",
     "role": "教職員",
-    "title": "幼兒園廚工",
-    "display_label": "教職員 幼兒園廚工 楊秀珍"
+    "title": "警衛",
+    "display_label": "教職員 警衛 楊宗朋"
   },
   {
     "id": 139,
@@ -1662,10 +1662,10 @@
     "grade_num": 99,
     "seat": 23,
     "seat_str": "T23",
-    "name": "楊宗朋",
+    "name": "李枝香",
     "role": "教職員",
     "title": "警衛",
-    "display_label": "教職員 警衛 楊宗朋"
+    "display_label": "教職員 警衛 李枝香"
   },
   {
     "id": 140,
@@ -1674,10 +1674,10 @@
     "grade_num": 99,
     "seat": 24,
     "seat_str": "T24",
-    "name": "李枝香",
+    "name": "張惠華",
     "role": "教職員",
-    "title": "警衛",
-    "display_label": "教職員 警衛 李枝香"
+    "title": "課輔班教師",
+    "display_label": "教職員 課輔班教師 張惠華"
   },
   {
     "id": 141,
@@ -1686,10 +1686,10 @@
     "grade_num": 99,
     "seat": 25,
     "seat_str": "T25",
-    "name": "張惠華",
+    "name": "翁佳淇",
     "role": "教職員",
     "title": "課輔班教師",
-    "display_label": "教職員 課輔班教師 張惠華"
+    "display_label": "教職員 課輔班教師 翁佳淇"
   },
   {
     "id": 142,
@@ -1698,10 +1698,10 @@
     "grade_num": 99,
     "seat": 26,
     "seat_str": "T26",
-    "name": "翁佳淇",
+    "name": "周家妤",
     "role": "教職員",
     "title": "課輔班教師",
-    "display_label": "教職員 課輔班教師 翁佳淇"
+    "display_label": "教職員 課輔班教師 周家妤"
   },
   {
     "id": 143,
@@ -1710,10 +1710,10 @@
     "grade_num": 99,
     "seat": 27,
     "seat_str": "T27",
-    "name": "周家妤",
+    "name": "黃水樹",
     "role": "教職員",
-    "title": "課輔班教師",
-    "display_label": "教職員 課輔班教師 周家妤"
+    "title": "金獅陣教練",
+    "display_label": "教職員 金獅陣教練 黃水樹"
   },
   {
     "id": 144,
@@ -1722,10 +1722,10 @@
     "grade_num": 99,
     "seat": 28,
     "seat_str": "T28",
-    "name": "黃水樹",
+    "name": "陳孟菱",
     "role": "教職員",
-    "title": "金獅陣教練",
-    "display_label": "教職員 金獅陣教練 黃水樹"
+    "title": "音樂老師",
+    "display_label": "教職員 音樂老師 陳孟菱"
   },
   {
     "id": 145,
@@ -1734,10 +1734,10 @@
     "grade_num": 99,
     "seat": 29,
     "seat_str": "T29",
-    "name": "陳孟菱",
+    "name": "吳雪如",
     "role": "教職員",
-    "title": "音樂老師",
-    "display_label": "教職員 音樂老師 陳孟菱"
+    "title": "約聘人員",
+    "display_label": "教職員 約聘人員 吳雪如"
   },
   {
     "id": 146,
@@ -1746,10 +1746,10 @@
     "grade_num": 99,
     "seat": 30,
     "seat_str": "T30",
-    "name": "吳雪如",
+    "name": "林立樺",
     "role": "教職員",
-    "title": "校園大姊",
-    "display_label": "教職員 校園大姊 吳雪如"
+    "title": "實習老師",
+    "display_label": "教職員 實習老師 林立樺"
   },
   {
     "id": 147,
@@ -1758,10 +1758,10 @@
     "grade_num": 99,
     "seat": 31,
     "seat_str": "T31",
-    "name": "林立樺",
+    "name": "魏仲偉",
     "role": "教職員",
-    "title": "實習老師",
-    "display_label": "教職員 實習老師 林立樺"
+    "title": "本土語老師",
+    "display_label": "教職員 本土語老師 魏仲偉"
   },
   {
     "id": 148,
@@ -1770,10 +1770,10 @@
     "grade_num": 99,
     "seat": 32,
     "seat_str": "T32",
-    "name": "魏仲偉",
+    "name": "王琮雅",
     "role": "教職員",
-    "title": "本土語老師",
-    "display_label": "教職員 本土語老師 魏仲偉"
+    "title": "美勞老師",
+    "display_label": "教職員 美勞老師 王琮雅"
   },
   {
     "id": 149,
@@ -1782,10 +1782,10 @@
     "grade_num": 99,
     "seat": 33,
     "seat_str": "T33",
-    "name": "王琮雅",
+    "name": "侯庭慧",
     "role": "教職員",
-    "title": "美勞老師",
-    "display_label": "教職員 美勞老師 王琮雅"
+    "title": "舞蹈老師",
+    "display_label": "教職員 舞蹈老師 侯庭慧"
   },
   {
     "id": 150,
@@ -1794,10 +1794,10 @@
     "grade_num": 99,
     "seat": 34,
     "seat_str": "T34",
-    "name": "侯庭慧",
+    "name": "蔡佩紋",
     "role": "教職員",
-    "title": "舞蹈老師",
-    "display_label": "教職員 舞蹈老師 侯庭慧"
+    "title": "跳鼓陣教練",
+    "display_label": "教職員 跳鼓陣教練 蔡佩紋"
   },
   {
     "id": 151,
@@ -1806,10 +1806,10 @@
     "grade_num": 99,
     "seat": 35,
     "seat_str": "T35",
-    "name": "蔡佩紋",
+    "name": "蔡招治",
     "role": "教職員",
-    "title": "跳鼓陣教練",
-    "display_label": "教職員 跳鼓陣教練 蔡佩紋"
+    "title": "特教助理老師",
+    "display_label": "教職員 特教助理老師 蔡招治"
   },
   {
     "id": 152,
@@ -1818,10 +1818,10 @@
     "grade_num": 99,
     "seat": 36,
     "seat_str": "T36",
-    "name": "蔡招治",
+    "name": "洪美娟",
     "role": "教職員",
-    "title": "特教助理",
-    "display_label": "教職員 特教助理 蔡招治"
+    "title": "特教助理老師",
+    "display_label": "教職員 特教助理老師 洪美娟"
   },
   {
     "id": 153,
@@ -1830,10 +1830,10 @@
     "grade_num": 99,
     "seat": 37,
     "seat_str": "T37",
-    "name": "洪美娟",
+    "name": "鄭育姍",
     "role": "教職員",
-    "title": "特教助理",
-    "display_label": "教職員 特教助理 洪美娟"
+    "title": "特教助理老師",
+    "display_label": "教職員 特教助理老師 鄭育姍"
   },
   {
     "id": 154,
@@ -1842,21 +1842,9 @@
     "grade_num": 99,
     "seat": 38,
     "seat_str": "T38",
-    "name": "鄭育姍",
-    "role": "教職員",
-    "title": "特教助理",
-    "display_label": "教職員 特教助理 鄭育姍"
-  },
-  {
-    "id": 155,
-    "category": "staff",
-    "category_name": "教職員工",
-    "grade_num": 99,
-    "seat": 39,
-    "seat_str": "T39",
     "name": "高阿忍",
     "role": "教職員",
-    "title": "特教助理",
-    "display_label": "教職員 特教助理 高阿忍"
+    "title": "特教助理老師",
+    "display_label": "教職員 特教助理老師 高阿忍"
   }
 ]
