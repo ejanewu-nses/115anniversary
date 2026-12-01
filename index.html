@@ -987,26 +987,32 @@
       const detRed = document.getElementById('detail-red');
       if (detRed) detRed.innerText = `（體育 ${redSports} 分 ＋ 精神 ${redSpirit} 分）`;
 
-      // 3. 計算即時戰況排名
-      const ranking = [
+      // 3. 計算即時戰況排名（支援同分並列）
+      const sortedRanking = [
         { team: 'green', name: '綠隊', score: greenTotal },
         { team: 'blue', name: '藍隊', score: blueTotal },
         { team: 'red', name: '紅隊', score: redTotal }
       ].sort((a, b) => b.score - a.score);
+      const ranking = sortedRanking.map((item, idx) => {
+        const rank = (idx > 0 && item.score === sortedRanking[idx - 1].score) ? sortedRanking[idx - 1]._rank : idx;
+        item._rank = rank;
+        return { ...item, rank };
+      });
 
       const topScore = ranking[0].score;
+      const topLeadersCount = ranking.filter(r => r.score === topScore).length;
       const medals = ['🥇', '🥈', '🥉'];
       const summaryEl = document.getElementById('scoreboard-summary-text');
       if (summaryEl) {
         if (topScore === 0) {
           summaryEl.innerText = '體育競技與互助精神分數雙軌累計，三大戰隊蓄勢待發！';
         } else {
-          const parts = ranking.map((r, idx) => {
-            if (idx === 0) {
-              return `${medals[idx]} ${r.name} ${r.score} 分暫居領先`;
+          const parts = ranking.map(r => {
+            if (r.score === topScore) {
+              return `${medals[r.rank]} ${r.name} ${r.score} 分${topLeadersCount > 1 ? '並列領先' : '暫居領先'}`;
             } else {
               const diff = topScore - r.score;
-              return `${medals[idx]} ${r.name} ${r.score} 分（${diff === 0 ? '同分並列' : `僅差 ${diff} 分`}）`;
+              return `${medals[r.rank]} ${r.name} ${r.score} 分（僅差 ${diff} 分）`;
             }
           });
           summaryEl.innerText = parts.join(' ｜ ');
@@ -1015,26 +1021,27 @@
 
       // 4. 動態更新三隊長條圖寬度與右側分數
       const maxVal = Math.max(greenTotal, blueTotal, redTotal, 20);
+      const leaderLabel = topLeadersCount > 1 ? ' (並列領先)' : ' (目前領先)';
       
       const barGreen = document.getElementById('bar-green');
       const textGreen = document.getElementById('bar-green-text');
       if (barGreen && textGreen) {
         barGreen.style.width = Math.min(100, Math.max(8, Math.round((greenTotal / (maxVal * 1.15)) * 100))) + '%';
-        textGreen.innerText = greenTotal + ' 分' + (greenTotal === topScore && topScore > 0 ? ' (目前領先)' : '');
+        textGreen.innerText = greenTotal + ' 分' + (greenTotal === topScore && topScore > 0 ? leaderLabel : '');
       }
 
       const barBlue = document.getElementById('bar-blue');
       const textBlue = document.getElementById('bar-blue-text');
       if (barBlue && textBlue) {
         barBlue.style.width = Math.min(100, Math.max(8, Math.round((blueTotal / (maxVal * 1.15)) * 100))) + '%';
-        textBlue.innerText = blueTotal + ' 分' + (blueTotal === topScore && topScore > 0 ? ' (目前領先)' : '');
+        textBlue.innerText = blueTotal + ' 分' + (blueTotal === topScore && topScore > 0 ? leaderLabel : '');
       }
 
       const barRed = document.getElementById('bar-red');
       const textRed = document.getElementById('bar-red-text');
       if (barRed && textRed) {
         barRed.style.width = Math.min(100, Math.max(8, Math.round((redTotal / (maxVal * 1.15)) * 100))) + '%';
-        textRed.innerText = redTotal + ' 分' + (redTotal === topScore && topScore > 0 ? ' (目前領先)' : '');
+        textRed.innerText = redTotal + ' 分' + (redTotal === topScore && topScore > 0 ? leaderLabel : '');
       }
     }
 

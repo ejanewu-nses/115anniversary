@@ -878,20 +878,32 @@
       if (detRed) detRed.innerText = `（體育 ${sports.red} 分 ＋ 精神 ${spirit.red} 分）`;
 
       // 排名排序與頂部徽章即時更新
-      const ranking = [
+      // 共用：計算標準並列排名 (0=🥇, 1=🥈, 2=🥉) 與領先群
+      const assignRanks = (items, key) => {
+        const sorted = [...items].sort((a, b) => b[key] - a[key]);
+        return sorted.map((item, idx) => {
+          const rank = (idx > 0 && item[key] === sorted[idx - 1][key]) ? sorted[idx - 1]._rank : idx;
+          item._rank = rank;
+          return { ...item, rank };
+        });
+      };
+
+      const rawRanking = [
         { team: 'green', name: '綠隊', score: total.green },
         { team: 'blue', name: '藍隊', score: total.blue },
         { team: 'red', name: '紅隊', score: total.red }
-      ].sort((a, b) => b.score - a.score);
+      ];
+      const ranking = assignRanks(rawRanking, 'score');
 
       const medals = ['🥇', '🥈', '🥉'];
-      ranking.forEach((r, idx) => {
+      ranking.forEach(r => {
         const badge = document.getElementById(`badge-${r.team}`);
-        if (badge) badge.innerText = `${medals[idx]} ${r.name} ${r.score} 分`;
+        if (badge) badge.innerText = `${medals[r.rank]} ${r.name} ${r.score} 分`;
       });
 
-      // 更新儀表板長條圖與文字 (領先或差距 - 動態自適應比例尺)
+      // 更新儀表板長條圖與文字 (領先、並列或差距 - 動態自適應比例尺)
       const topScore = ranking[0].score;
+      const topLeadersCount = ranking.filter(r => r.score === topScore).length;
       const TARGET_LEADER_PCT = 88; // 領先者呈現 88% 飽滿長度，美觀具張力
 
       ['green', 'blue', 'red'].forEach(team => {
@@ -902,7 +914,7 @@
           if (topScore === 0) {
             barText.innerText = `0 分 (準備開賽)`;
           } else if (score === topScore) {
-            barText.innerText = `${score} 分 (目前領先)`;
+            barText.innerText = topLeadersCount > 1 ? `${score} 分 (並列領先)` : `${score} 分 (目前領先)`;
           } else {
             barText.innerText = `${score} 分（差距 ${topScore - score} 分）`;
           }
@@ -942,20 +954,30 @@
           return;
         }
 
-        const teams = [
+        const teams = assignRanks([
           { name: '綠隊', count: g, icon: '🟢' },
           { name: '藍隊', count: b, icon: '🔵' },
           { name: '紅隊', count: r, icon: '🔴' }
-        ].sort((x, y) => y.count - x.count);
+        ], 'count');
 
         const medals = ['🥇', '🥈', '🥉'];
-        listEl.innerHTML = teams.map((t, idx) => `
-          <li>${medals[idx]} ${t.name}：<strong>${t.count}</strong> 人達標</li>
+        listEl.innerHTML = teams.map(t => `
+          <li>${medals[t.rank]} ${t.name}：<strong>${t.count}</strong> 人達標</li>
         `).join('');
 
         if (winEl) {
-          winEl.innerText = `${teams[0].name}領先`;
-          winEl.className = 'font-bold text-emerald-700';
+          const topCount = teams[0].count;
+          const leaders = teams.filter(t => t.count === topCount);
+          if (leaders.length === 3) {
+            winEl.innerText = '三隊平手';
+            winEl.className = 'font-bold text-amber-700';
+          } else if (leaders.length === 2) {
+            winEl.innerText = `${leaders.map(l => l.name.replace('隊', '')).join('、')}隊平手`;
+            winEl.className = 'font-bold text-amber-700';
+          } else {
+            winEl.innerText = `${leaders[0].name}領先`;
+            winEl.className = 'font-bold text-emerald-700';
+          }
         }
       };
 
@@ -972,15 +994,15 @@
           el.innerHTML = `<span class="text-slate-400 font-medium">⏳ 尚未開賽（賽程準備中）</span>`;
           return;
         }
-        const teams = [
+        const teams = assignRanks([
           { name: '綠隊', score: g, color: 'text-emerald-700' },
           { name: '藍隊', score: b, color: 'text-blue-700' },
           { name: '紅隊', score: r, color: 'text-rose-700' }
-        ].sort((x, y) => y.score - x.score);
+        ], 'score');
 
         const medals = ['🥇', '🥈', '🥉'];
-        el.innerHTML = teams.map((t, idx) => `
-          <span class="${t.color}">${medals[idx]} ${t.name} (+${t.score}分)</span>
+        el.innerHTML = teams.map(t => `
+          <span class="${t.color}">${medals[t.rank]} ${t.name} (+${t.score}分)</span>
         `).join(' ｜ ');
       };
 
@@ -1006,15 +1028,15 @@
           `;
         }
         if (cardDodgeRanking) {
-          const teams = [
+          const teams = assignRanks([
             { name: '綠隊', score: dgGreen, color: 'text-emerald-700' },
             { name: '藍隊', score: dgBlue, color: 'text-blue-700' },
             { name: '紅隊', score: dgRed, color: 'text-rose-700' }
-          ].sort((x, y) => y.score - x.score);
+          ], 'score');
 
           const medals = ['🥇 冠軍', '🥈 亞軍', '🥉 季軍'];
-          cardDodgeRanking.innerHTML = teams.map((t, idx) => `
-            <span class="${t.color}">${medals[idx]}：<strong>${t.name}</strong> (+${t.score}分)</span>
+          cardDodgeRanking.innerHTML = teams.map(t => `
+            <span class="${t.color}">${medals[t.rank]}：<strong>${t.name}</strong> (+${t.score}分)</span>
           `).join('');
         }
       }
@@ -1026,15 +1048,15 @@
         if (g === 0 && b === 0 && r === 0) {
           cardRainbow.innerHTML = `<span class="text-slate-400 font-medium py-1">⏳ 尚未登場（12/05 歡樂開賽）</span>`;
         } else {
-          const teams = [
+          const teams = assignRanks([
             { name: '綠隊', score: g, color: 'text-emerald-700' },
             { name: '藍隊', score: b, color: 'text-blue-700' },
             { name: '紅隊', score: r, color: 'text-rose-700' }
-          ].sort((x, y) => y.score - x.score);
+          ], 'score');
 
           const medals = ['🥇 冠軍', '🥈 亞軍', '🥉 季軍'];
-          cardRainbow.innerHTML = teams.map((t, idx) => `
-            <span class="${t.color}">${medals[idx]}：<strong>${t.name}</strong> (+${t.score}分)</span>
+          cardRainbow.innerHTML = teams.map(t => `
+            <span class="${t.color}">${medals[t.rank]}：<strong>${t.name}</strong> (+${t.score}分)</span>
           `).join('');
         }
       }
@@ -1046,15 +1068,15 @@
         if (g === 0 && b === 0 && r === 0) {
           cardParentFun.innerHTML = `<span class="text-slate-400 font-medium py-1">⏳ 尚未登場（12/05 親子歡樂開賽）</span>`;
         } else {
-          const teams = [
+          const teams = assignRanks([
             { name: '綠隊', score: g, color: 'text-emerald-700' },
             { name: '藍隊', score: b, color: 'text-blue-700' },
             { name: '紅隊', score: r, color: 'text-rose-700' }
-          ].sort((x, y) => y.score - x.score);
+          ], 'score');
 
           const medals = ['🥇 冠軍', '🥈 亞軍', '🥉 季軍'];
-          cardParentFun.innerHTML = teams.map((t, idx) => `
-            <span class="${t.color}">${medals[idx]}：<strong>${t.name}</strong> (+${t.score}分)</span>
+          cardParentFun.innerHTML = teams.map(t => `
+            <span class="${t.color}">${medals[t.rank]}：<strong>${t.name}</strong> (+${t.score}分)</span>
           `).join('');
         }
       }
@@ -1068,15 +1090,15 @@
           el.innerHTML = `<div class="text-slate-400 font-medium py-1">⏳ 尚未登場（12/05 鳴槍開跑）</div>`;
           return;
         }
-        const teams = [
+        const teams = assignRanks([
           { name: '綠隊', score: g, color: 'text-emerald-700' },
           { name: '藍隊', score: b, color: 'text-blue-700' },
           { name: '紅隊', score: r, color: 'text-rose-700' }
-        ].sort((x, y) => y.score - x.score);
+        ], 'score');
 
         const medals = ['🥇 冠軍', '🥈 亞軍', '🥉 季軍'];
-        el.innerHTML = teams.map((t, idx) => `
-          <div>${medals[idx]}：<strong class="${t.color}">${t.name}</strong> (+${t.score} 分)</div>
+        el.innerHTML = teams.map(t => `
+          <div>${medals[t.rank]}：<strong class="${t.color}">${t.name}</strong> (+${t.score} 分)</div>
         `).join('');
       };
 
