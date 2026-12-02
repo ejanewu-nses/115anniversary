@@ -9,7 +9,8 @@
     "image": "images/raffle/高級直立式電風扇.jpg",
     "unit": "台",
     "icon": "fa-fan",
-    "stage": 4
+    "stage": 4,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p02",
@@ -21,7 +22,8 @@
     "image": "images/raffle/智慧感應式垃圾桶.jpg",
     "unit": "台",
     "icon": "fa-trash-can",
-    "stage": 4
+    "stage": 4,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p03",
@@ -33,7 +35,8 @@
     "image": "images/raffle/彼得兔不鏽鋼保溫杯.jpg",
     "unit": "個",
     "icon": "fa-mug-hot",
-    "stage": 3
+    "stage": 3,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p04",
@@ -45,7 +48,8 @@
     "image": "images/raffle/超萌水豚造型後背包.jpg",
     "unit": "個",
     "icon": "fa-bag-shopping",
-    "stage": 4
+    "stage": 4,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p05",
@@ -57,7 +61,8 @@
     "image": "images/raffle/多功能減壓實用後背包.jpg",
     "unit": "個",
     "icon": "fa-briefcase",
-    "stage": 4
+    "stage": 4,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p06",
@@ -69,7 +74,8 @@
     "image": "images/raffle/蠟筆小新餐具餐盒套裝組.jpg",
     "unit": "組",
     "icon": "fa-utensils",
-    "stage": 3
+    "stage": 3,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p07",
@@ -81,7 +87,8 @@
     "image": "images/raffle/精選水果刀具組.jpg",
     "unit": "套",
     "icon": "fa-kitchen-set",
-    "stage": 2
+    "stage": 2,
+    "sponsor": "蔡博安顧問"
   },
   {
     "id": "p08",
@@ -93,7 +100,8 @@
     "image": "images/raffle/方形親膚舒適大抱枕.jpg",
     "unit": "個",
     "icon": "fa-couch",
-    "stage": 2
+    "stage": 2,
+    "sponsor": "黃柄輝顧問"
   },
   {
     "id": "p09",
@@ -105,7 +113,8 @@
     "image": "images/raffle/長形萌萌趴趴狗抱枕.jpg",
     "unit": "隻",
     "icon": "fa-dog",
-    "stage": 2
+    "stage": 2,
+    "sponsor": "黃柄輝顧問"
   },
   {
     "id": "p10",
@@ -117,7 +126,8 @@
     "image": "images/raffle/短型萌萌趴趴狗抱枕.jpg",
     "unit": "隻",
     "icon": "fa-dog",
-    "stage": 2
+    "stage": 2,
+    "sponsor": "黃柄輝顧問"
   },
   {
     "id": "p11",
@@ -129,7 +139,8 @@
     "image": "images/raffle/Smartivity 木質益智拼組玩具.jpg",
     "unit": "盒",
     "icon": "fa-puzzle-piece",
-    "stage": 3
+    "stage": 3,
+    "sponsor": "蔡博安顧問"
   },
   {
     "id": "p12",
@@ -141,7 +152,8 @@
     "image": "images/raffle/Panasonic吹風機.jpg",
     "unit": "台",
     "icon": "fa-wind",
-    "stage": 3
+    "stage": 3,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p13",
@@ -153,7 +165,8 @@
     "image": "images/raffle/Kinyo吹風機.jpg",
     "unit": "台",
     "icon": "fa-wind",
-    "stage": 3
+    "stage": 3,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p14",
@@ -165,7 +178,8 @@
     "image": "images/raffle/迷你型便攜旅行吹風機.jpg",
     "unit": "台",
     "icon": "fa-wind",
-    "stage": 2
+    "stage": 2,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p15",
@@ -177,7 +191,8 @@
     "image": "images/raffle/隨身手持小風扇.jpg",
     "unit": "台",
     "icon": "fa-fan",
-    "stage": 2
+    "stage": 2,
+    "sponsor": "郭雅婷會長"
   },
   {
     "id": "p16",
@@ -189,7 +204,8 @@
     "image": "images/raffle/台灣優質在地好米 (3kg).jpg",
     "unit": "包",
     "icon": "fa-bowl-rice",
-    "stage": 3
+    "stage": 3,
+    "sponsor": "錦德慈惠堂"
   },
   {
     "id": "p17",
@@ -201,7 +217,8 @@
     "image": "images/raffle/典雅美型面紙盒.jpg",
     "unit": "個",
     "icon": "fa-box-open",
-    "stage": 1
+    "stage": 1,
+    "sponsor": "黃柄輝顧問"
   },
   {
     "id": "p18",
@@ -213,7 +230,8 @@
     "image": "images/raffle/居家優雅防水桌巾.jpg",
     "unit": "條",
     "icon": "fa-table-cells",
-    "stage": 1
+    "stage": 1,
+    "sponsor": "黃柄輝顧問"
   },
   {
     "id": "p19",
@@ -225,6 +243,20 @@
     "image": "images/raffle/方形親膚小枕.jpg",
     "unit": "個",
     "icon": "fa-couch",
-    "stage": 1
+    "stage": 1,
+    "sponsor": "黃柄輝顧問"
+  },
+  {
+    "id": "p20",
+    "tier": "living",
+    "tier_name": "生活美學賞",
+    "name": "高雅便攜水壺",
+    "total": 30,
+    "remaining": 30,
+    "image": "images/raffle/高雅便攜水壺.png",
+    "unit": "個",
+    "icon": "fa-bottle-water",
+    "stage": 1,
+    "sponsor": "錦德慈惠堂"
   }
 ]
