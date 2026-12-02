@@ -1638,10 +1638,10 @@
     "grade_num": 99,
     "seat": 21,
     "seat_str": "T21",
-    "name": "楊秀珍",
+    "name": "郭阿秋",
     "role": "教職員",
     "title": "幼兒園廚工",
-    "display_label": "教職員 幼兒園廚工 楊秀珍"
+    "display_label": "教職員 幼兒園廚工 郭阿秋"
   },
   {
     "id": 138,
@@ -1846,5 +1846,53 @@
     "role": "教職員",
     "title": "特教助理老師",
     "display_label": "教職員 特教助理老師 高阿忍"
+  },
+  {
+    "id": 155,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 39,
+    "seat_str": "T39",
+    "name": "呂天琦",
+    "role": "教職員",
+    "title": "科任老師",
+    "display_label": "教職員 科任老師 呂天琦"
+  },
+  {
+    "id": 156,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 40,
+    "seat_str": "T40",
+    "name": "蔡昀庭",
+    "role": "教職員",
+    "title": "科任老師",
+    "display_label": "教職員 科任老師 蔡昀庭"
+  },
+  {
+    "id": 157,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 41,
+    "seat_str": "T41",
+    "name": "郭國欽",
+    "role": "教職員",
+    "title": "科任老師",
+    "display_label": "教職員 科任老師 郭國欽"
+  },
+  {
+    "id": 158,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 42,
+    "seat_str": "T42",
+    "name": "顏瑞蓮",
+    "role": "教職員",
+    "title": "科任老師",
+    "display_label": "教職員 科任老師 顏瑞蓮"
   }
 ]
