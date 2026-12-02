@@ -1894,5 +1894,29 @@
     "role": "教職員",
     "title": "科任老師",
     "display_label": "教職員 科任老師 顏瑞蓮"
+  },
+  {
+    "id": 159,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 43,
+    "seat_str": "T43",
+    "name": "周政弘",
+    "role": "教職員",
+    "title": "烏克麗麗老師",
+    "display_label": "教職員 烏克麗麗老師 周政弘"
+  },
+  {
+    "id": 160,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 44,
+    "seat_str": "T44",
+    "name": "陳東玲",
+    "role": "教職員",
+    "title": "學扶老師",
+    "display_label": "教職員 學扶老師 陳東玲"
   }
 ]
