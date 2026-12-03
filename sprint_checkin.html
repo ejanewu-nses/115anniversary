@@ -212,7 +212,7 @@
 
     <!-- 頂部導覽列（列印時隱藏） -->
     <header class="no-print sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
-      <div class="max-w-4xl mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-2">
+      <div class="max-w-5xl mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
           <a href="index.html" class="w-10 h-10 rounded-full bg-white p-0.5 border-2 border-amber-300 flex items-center justify-center shrink-0 overflow-hidden" aria-label="返回南興國小校慶首頁">
             <img src="images/school_logo.jpg" alt="南興國小校徽" class="w-full h-full object-contain">
@@ -257,7 +257,7 @@
 
     <!-- 即時通知橫幅（當其他手機完成某組檢錄時提醒終點裁判） -->
     <div id="live-toast" role="status" aria-live="polite" hidden
-      class="no-print max-w-4xl mx-auto px-3 sm:px-5 pt-2.5">
+      class="no-print max-w-5xl mx-auto px-3 sm:px-5 pt-2.5">
       <div class="bg-emerald-900 text-white rounded-2xl px-3.5 py-2.5 shadow-lg flex items-center justify-between gap-2 text-xs sm:text-sm font-bold">
         <div class="flex items-center gap-2 min-w-0">
           <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
@@ -275,7 +275,7 @@
     </div>
 
     <!-- 主操作區（列印時隱藏） -->
-    <main class="no-print max-w-4xl mx-auto px-3 sm:px-5 pt-3 space-y-3">
+    <main class="no-print max-w-5xl mx-auto px-3 sm:px-5 pt-3 space-y-3">
 
       <!-- 1. 全校總進度條 ＋ 角色模式切換 ＋ 選手快速搜尋 -->
       <section class="bg-white rounded-2xl p-3 sm:p-4 border border-slate-200 shadow-xs space-y-2.5" aria-label="檢錄進度與快速搜尋">
@@ -283,7 +283,7 @@
           <div class="flex items-center gap-2">
             <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-lg text-xs font-black">
               <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i>
-              全場總進度：<span id="global-progress-text">0 / 100 人</span>
+              全場總進度：<span id="global-progress-text">0 / 116 人</span>
             </span>
             <span id="global-absent-chip" class="hidden px-2 py-1 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold">
               缺席 <span id="global-absent-count">0</span> 人
@@ -322,11 +322,29 @@
         <div id="search-results" hidden class="divide-y divide-slate-100 border border-slate-200 rounded-xl bg-white max-h-64 overflow-y-auto shadow-sm"></div>
       </section>
 
-      <!-- 2. 第一層：6大賽程組別（單行水平滾動 Tablist） -->
+      <!-- 2. 第一層：7大賽程組別（單行水平滾動 Tablist + 溢出時顯示左右捲動鈕） -->
       <section class="bg-white rounded-2xl p-2 sm:p-2.5 border border-slate-200 shadow-xs">
-        <div id="division-tablist" role="tablist" aria-label="個人短跑賽程組別" class="tablist-scroll pb-1"></div>
-        <div class="mt-2 pt-2 border-t border-slate-100">
-          <div id="heat-tablist" role="tablist" aria-label="該賽程組次" class="tablist-scroll pb-1"></div>
+        <div class="flex items-center gap-1">
+          <button type="button" id="div-scroll-left" hidden aria-label="向左捲動賽程組別"
+            class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black shrink-0 cursor-pointer">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <div id="division-tablist" role="tablist" aria-label="個人短跑賽程組別" class="tablist-scroll pb-1 flex-1 min-w-0"></div>
+          <button type="button" id="div-scroll-right" hidden aria-label="向右捲動賽程組別"
+            class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black shrink-0 cursor-pointer">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="mt-2 pt-2 border-t border-slate-100 flex items-center gap-1">
+          <button type="button" id="heat-scroll-left" hidden aria-label="向左捲動組次"
+            class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black shrink-0 cursor-pointer">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <div id="heat-tablist" role="tablist" aria-label="該賽程組次" class="tablist-scroll pb-1 flex-1 min-w-0"></div>
+          <button type="button" id="heat-scroll-right" hidden aria-label="向右捲動組次"
+            class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black shrink-0 cursor-pointer">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
         </div>
       </section>
 
@@ -397,7 +415,7 @@
 
     <!-- 底部固定快速切換列（手機單手操作核心） -->
     <nav class="no-print bottom-bar bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_20px_rgba(15,23,42,0.08)]" aria-label="組次快速切換">
-      <div class="max-w-4xl mx-auto pt-2.5 flex items-center justify-between gap-2">
+      <div class="max-w-5xl mx-auto pt-2.5 flex items-center justify-between gap-2">
         <button type="button" id="prev-heat-btn"
           class="px-3.5 sm:px-5 py-2.5 bg-slate-100 hover:bg-slate-200 active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none text-slate-800 text-sm font-black rounded-xl flex items-center gap-1.5 transition cursor-pointer">
           <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
@@ -711,7 +729,7 @@
         btn.setAttribute('role', 'tab');
         btn.setAttribute('aria-selected', selected ? 'true' : 'false');
         btn.tabIndex = selected ? 0 : -1;
-        btn.className = `tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer flex items-center gap-1.5 ${
+        btn.className = `tab-btn px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-[13px] font-black transition cursor-pointer flex items-center gap-1 ${
           selected ? 'bg-rose-50 text-rose-800' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
         }`;
         btn.innerHTML = `
@@ -729,6 +747,17 @@
           requestAnimationFrame(() => scrollTabHorizontally(container, btn));
         }
       });
+      requestAnimationFrame(() => updateTabScrollButtons('division-tablist', 'div-scroll-left', 'div-scroll-right'));
+    }
+
+    function updateTabScrollButtons(listId, leftBtnId, rightBtnId) {
+      const list = document.getElementById(listId);
+      const leftBtn = document.getElementById(leftBtnId);
+      const rightBtn = document.getElementById(rightBtnId);
+      if (!list || !leftBtn || !rightBtn) return;
+      const overflow = list.scrollWidth > list.clientWidth + 2;
+      leftBtn.hidden = !overflow || list.scrollLeft <= 2;
+      rightBtn.hidden = !overflow || (list.scrollLeft + list.clientWidth >= list.scrollWidth - 2);
     }
 
     function renderHeatTabs(scrollTabs = false) {
@@ -765,6 +794,7 @@
           requestAnimationFrame(() => scrollTabHorizontally(container, btn));
         }
       });
+      requestAnimationFrame(() => updateTabScrollButtons('heat-tablist', 'heat-scroll-left', 'heat-scroll-right'));
     }
 
     function updateModeButtons() {
@@ -1679,6 +1709,20 @@
 
       attachTablistKeys(document.getElementById('division-tablist'), idx => selectDivision(idx));
       attachTablistKeys(document.getElementById('heat-tablist'), idx => selectHeat(idx));
+
+      // 左右捲動按鈕與 Resize 偵測（窄螢幕或平板時自動顯示）
+      const bindScrollPair = (listId, leftId, rightId) => {
+        const list = document.getElementById(listId);
+        const leftBtn = document.getElementById(leftId);
+        const rightBtn = document.getElementById(rightId);
+        const refresh = () => updateTabScrollButtons(listId, leftId, rightId);
+        leftBtn.addEventListener('click', () => list.scrollBy({ left: -180, behavior: 'smooth' }));
+        rightBtn.addEventListener('click', () => list.scrollBy({ left: 180, behavior: 'smooth' }));
+        list.addEventListener('scroll', refresh, { passive: true });
+        if (window.ResizeObserver) new ResizeObserver(() => requestAnimationFrame(refresh)).observe(list);
+      };
+      bindScrollPair('division-tablist', 'div-scroll-left', 'div-scroll-right');
+      bindScrollPair('heat-tablist', 'heat-scroll-left', 'heat-scroll-right');
 
       document.getElementById('mode-checkin-btn').addEventListener('click', () => {
         state.scoreMode = false;
