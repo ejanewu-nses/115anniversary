@@ -91,19 +91,6 @@
     "sponsor": "蔡博安顧問"
   },
   {
-    "id": "p08",
-    "tier": "soothing",
-    "tier_name": "舒活療癒賞",
-    "name": "方形親膚舒適大抱枕",
-    "total": 1,
-    "remaining": 1,
-    "image": "images/raffle/方形親膚舒適大抱枕.jpg",
-    "unit": "個",
-    "icon": "fa-couch",
-    "stage": 2,
-    "sponsor": "黃柄輝顧問"
-  },
-  {
     "id": "p09",
     "tier": "soothing",
     "tier_name": "舒活療癒賞",
@@ -212,8 +199,8 @@
     "tier": "living",
     "tier_name": "生活美學賞",
     "name": "典雅美型面紙盒",
-    "total": 30,
-    "remaining": 30,
+    "total": 20,
+    "remaining": 20,
     "image": "images/raffle/典雅美型面紙盒.jpg",
     "unit": "個",
     "icon": "fa-box-open",
@@ -225,8 +212,8 @@
     "tier": "living",
     "tier_name": "生活美學賞",
     "name": "居家優雅防水桌巾",
-    "total": 30,
-    "remaining": 30,
+    "total": 20,
+    "remaining": 20,
     "image": "images/raffle/居家優雅防水桌巾.jpg",
     "unit": "條",
     "icon": "fa-table-cells",
@@ -271,5 +258,31 @@
     "icon": "fa-ticket",
     "stage": 4,
     "sponsor": "王榮晟顧問"
+  },
+  {
+    "id": "p22",
+    "tier": "living",
+    "tier_name": "生活美學賞",
+    "name": "好運200現金紅包",
+    "total": 5,
+    "remaining": 5,
+    "image": "images/raffle/好運200現金紅包.jpg",
+    "unit": "包",
+    "icon": "fa-envelope-open-text",
+    "stage": 3,
+    "sponsor": "家長委員會"
+  },
+  {
+    "id": "p23",
+    "tier": "living",
+    "tier_name": "生活美學賞",
+    "name": "驚人100現金紅包",
+    "total": 5,
+    "remaining": 5,
+    "image": "images/raffle/驚人100現金紅包.jpg",
+    "unit": "包",
+    "icon": "fa-envelope-open-text",
+    "stage": 2,
+    "sponsor": "家長委員會"
   }
 ]
