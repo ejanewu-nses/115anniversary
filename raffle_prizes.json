@@ -258,5 +258,18 @@
     "icon": "fa-bottle-water",
     "stage": 1,
     "sponsor": "錦德慈惠堂"
+  },
+  {
+    "id": "p21",
+    "tier": "living",
+    "tier_name": "生活美學賞",
+    "name": "王品集團500元商品卡",
+    "total": 15,
+    "remaining": 15,
+    "image": "images/raffle/王品集團500元商品卡.jpg",
+    "unit": "份",
+    "icon": "fa-ticket",
+    "stage": 4,
+    "sponsor": "王榮晟顧問"
   }
 ]
