@@ -1711,15 +1711,45 @@
     }
 
     async function loadStaffRaffleRoster() {
+      let cloudMembers = null;
       try {
         const snap = await getDoc(doc(db, 'raffle_private', 'members'));
         if (snap.exists() && Array.isArray(snap.data().members)) {
-          baseMembers = snap.data().members;
-          localStorage.setItem(MEMBERS_CACHE_KEY, JSON.stringify(baseMembers));
+          cloudMembers = snap.data().members;
         }
       } catch (err) {
-        const cached = localStorage.getItem(MEMBERS_CACHE_KEY);
-        if (cached) baseMembers = JSON.parse(cached);
+        console.warn('Firestore roster read fallback:', err);
+      }
+
+      // 嘗試抓取最新線上名冊並自動同步至 Firestore 雲端，確保與套印摸彩券 100% 一致
+      try {
+        const resp = await fetch(`raffle_members.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (resp.ok) {
+          const latestMembers = await resp.json();
+          if (Array.isArray(latestMembers) && latestMembers.length > 0) {
+            baseMembers = latestMembers;
+            localStorage.setItem(MEMBERS_CACHE_KEY, JSON.stringify(baseMembers));
+            if (!cloudMembers || JSON.stringify(cloudMembers) !== JSON.stringify(latestMembers)) {
+              await setDoc(doc(db, 'raffle_private', 'members'), {
+                members: latestMembers,
+                updatedAt: new Date().toISOString()
+              });
+              console.log(`已自動將最新 ${latestMembers.length} 人名冊同步至 Firestore 雲端！`);
+            }
+          }
+        }
+      } catch (fetchErr) {
+        console.warn('Fetch raffle_members.json skipped:', fetchErr);
+      }
+
+      if (baseMembers.length === 0) {
+        if (cloudMembers) {
+          baseMembers = cloudMembers;
+          localStorage.setItem(MEMBERS_CACHE_KEY, JSON.stringify(baseMembers));
+        } else {
+          const cached = localStorage.getItem(MEMBERS_CACHE_KEY);
+          if (cached) baseMembers = JSON.parse(cached);
+        }
       }
 
       if (unsubGuests) unsubGuests();
