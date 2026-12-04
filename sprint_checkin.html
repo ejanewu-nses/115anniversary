@@ -809,6 +809,28 @@
       }
     }
 
+    function checkedBtnClass(isChecked) {
+      return `px-3.5 sm:px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm flex items-center gap-1.5 transition cursor-pointer ${
+        isChecked
+          ? 'bg-emerald-600 text-white border-2 border-emerald-600 shadow-sm'
+          : 'bg-white hover:bg-emerald-50 text-slate-700 border-2 border-slate-300 hover:border-emerald-400'
+      }`;
+    }
+
+    function checkedBtnHtml(isChecked) {
+      return isChecked
+        ? '<i class="fa-solid fa-square-check" aria-hidden="true"></i><span>已報到</span>'
+        : '<i class="fa-regular fa-square text-slate-400" aria-hidden="true"></i><span>報到</span>';
+    }
+
+    function absentBtnClass(isAbsent) {
+      return `px-2.5 sm:px-3 py-2.5 rounded-xl font-bold text-xs transition cursor-pointer ${
+        isAbsent
+          ? 'bg-rose-600 text-white border border-rose-600 shadow-sm'
+          : 'bg-slate-50 hover:bg-rose-50 text-slate-500 hover:text-rose-700 border border-slate-200'
+      }`;
+    }
+
     function syncLanesInPlace(div, heat, highlightLane = null) {
       const container = document.getElementById('lanes-container');
       heat.lanes.forEach(lane => {
@@ -844,22 +866,18 @@
 
         const checkedBtn = card.querySelector('button[data-action="checked"]');
         if (checkedBtn) {
-          checkedBtn.setAttribute('aria-pressed', String(status === 'checked'));
-          checkedBtn.className = `px-3.5 sm:px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm flex items-center gap-1 transition cursor-pointer ${
-            status === 'checked'
-              ? 'bg-emerald-600 text-white shadow-sm'
-              : 'bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-300'
-          }`;
+          const isChecked = status === 'checked';
+          checkedBtn.setAttribute('aria-pressed', String(isChecked));
+          checkedBtn.className = checkedBtnClass(isChecked);
+          checkedBtn.innerHTML = checkedBtnHtml(isChecked);
         }
 
         const absentBtn = card.querySelector('button[data-action="absent"]');
         if (absentBtn) {
-          absentBtn.setAttribute('aria-pressed', String(status === 'absent'));
-          absentBtn.className = `px-2.5 sm:px-3 py-2.5 rounded-xl font-bold text-xs transition cursor-pointer ${
-            status === 'absent'
-              ? 'bg-rose-600 text-white shadow-sm'
-              : 'bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-700 border border-slate-200'
-          }`;
+          const isAbsent = status === 'absent';
+          absentBtn.setAttribute('aria-pressed', String(isAbsent));
+          absentBtn.className = absentBtnClass(isAbsent);
+          absentBtn.textContent = isAbsent ? '已缺席' : '缺席';
         }
 
         const timePill = card.querySelector('[data-time-pill]');
@@ -991,23 +1009,14 @@
             <div class="flex items-center gap-1.5 shrink-0">
               <button type="button" data-action="checked" data-lane="${lane.lane}"
                 aria-pressed="${status === 'checked'}"
-                class="px-3.5 sm:px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm flex items-center gap-1 transition cursor-pointer ${
-                  status === 'checked'
-                    ? 'bg-emerald-600 text-white shadow-sm'
-                    : 'bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-300'
-                }">
-                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                <span>已報到</span>
+                class="${checkedBtnClass(status === 'checked')}">
+                ${checkedBtnHtml(status === 'checked')}
               </button>
 
               <button type="button" data-action="absent" data-lane="${lane.lane}"
                 aria-pressed="${status === 'absent'}"
-                class="px-2.5 sm:px-3 py-2.5 rounded-xl font-bold text-xs transition cursor-pointer ${
-                  status === 'absent'
-                    ? 'bg-rose-600 text-white shadow-sm'
-                    : 'bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-700 border border-slate-200'
-                }">
-                缺席
+                class="${absentBtnClass(status === 'absent')}">
+                ${status === 'absent' ? '已缺席' : '缺席'}
               </button>
             </div>
           </div>
