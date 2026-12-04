@@ -8,10 +8,10 @@ import json
 with open('raffle_members.json', 'r', encoding='utf-8') as f:
     members = json.load(f)
 
-# 8 blank backup tickets for VIP / on-site extras (160 + 8 = 168 = 21 A4 pages)
+# 7 blank backup tickets for VIP / on-site extras (161 + 7 = 168 = 21 A4 pages)
 backup_tickets = [
     {
-        'id': 160 + i,
+        'id': 161 + i,
         'category': 'guest',
         'category_name': '貴賓／志工專用',
         'seat_str': '現場加碼',
@@ -20,7 +20,7 @@ backup_tickets = [
         'title': '現場備用摸彩券',
         'display_label': f'現場備用券 {i:02d}'
     }
-    for i in range(1, 9)
+    for i in range(1, 8)
 ]
 all_tickets = members + backup_tickets
 
@@ -153,6 +153,6 @@ for page_idx in range(num_pages):
             run4.font.size = Pt(7.5)
             run4.font.color.rgb = RGBColor(156, 163, 175)
 
-out_file = '115學年度南興國小校慶大摸彩券套印名冊(160人完整版).docx'
+out_file = '115學年度南興國小校慶大摸彩券套印名冊(161人完整版).docx'
 doc.save(out_file)
 print(f'Saved updated {out_file} successfully!')

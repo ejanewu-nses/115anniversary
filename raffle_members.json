@@ -1918,5 +1918,17 @@
     "role": "教職員",
     "title": "學扶老師",
     "display_label": "教職員 學扶老師 陳東玲"
+  },
+  {
+    "id": 161,
+    "category": "staff",
+    "category_name": "教職員工",
+    "grade_num": 99,
+    "seat": 45,
+    "seat_str": "T45",
+    "name": "潘乾隆",
+    "role": "教職員",
+    "title": "約聘人員",
+    "display_label": "教職員 約聘人員 潘乾隆"
   }
 ]

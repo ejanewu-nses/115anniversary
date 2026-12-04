@@ -153,7 +153,7 @@
         </div>
         <div>
           <div class="text-xs text-slate-400 font-bold">獎品募集總數</div>
-          <div class="text-2xl font-black text-slate-800" id="stat-total-prizes">160 份</div>
+          <div class="text-2xl font-black text-slate-800" id="stat-total-prizes">161 份</div>
         </div>
       </div>
 
@@ -183,7 +183,7 @@
         </div>
         <div>
           <div class="text-xs text-slate-400 font-bold">全校摸彩總人數</div>
-          <div class="text-2xl font-black text-blue-600" id="stat-total-members">160 人</div>
+          <div class="text-2xl font-black text-blue-600" id="stat-total-members">161 人</div>
         </div>
       </div>
     </section>
@@ -197,11 +197,11 @@
           </div>
           <div>
             <h3 class="text-base sm:text-lg font-black text-slate-900">💖 特別銘謝・115學年度校慶大摸彩贊助芳名錄</h3>
-            <p class="text-xs text-slate-600 font-medium">誠摯感謝地方仕紳、家長會長官與宮廟大德鼎力相助，成就全校 160 位師生「人人有獎」的溫暖盛會！</p>
+            <p class="text-xs text-slate-600 font-medium">誠摯感謝地方仕紳、家長會長官與宮廟大德鼎力相助，成就全校 161 位師生「人人有獎」的溫暖盛會！</p>
           </div>
         </div>
         <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-white/90 border border-amber-300 text-amber-900 text-xs font-black shadow-sm">
-          🎉 總計募得 160 份・100% 達標
+          🎉 總計募得 161 份・100% 達標
         </span>
       </div>
 
@@ -225,9 +225,9 @@
         <div class="bg-white/95 rounded-2xl p-4 border border-emerald-100 shadow-sm hover:shadow transition">
           <div class="flex items-center justify-between mb-1.5">
             <span class="text-sm font-black text-emerald-800">⛩️ 錦德慈惠堂</span>
-            <span class="text-[11px] font-black px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">贊助 30 份</span>
+            <span class="text-[11px] font-black px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">贊助 31 份</span>
           </div>
-          <p class="text-[11px] text-slate-600 leading-relaxed">高雅便攜水壺 (25)、台灣優質在地好米 3kg (5)</p>
+          <p class="text-[11px] text-slate-600 leading-relaxed">高雅便攜水壺 (26)、台灣優質在地好米 3kg (5)</p>
         </div>
 
         <div class="bg-white/95 rounded-2xl p-4 border border-sky-100 shadow-sm hover:shadow transition">
@@ -266,11 +266,11 @@
       </div>
       <!-- 篩選獎項 (方案A: 生活風格情境賞，不分等級) -->
       <div class="flex items-center gap-1.5 text-xs font-bold flex-wrap">
-        <button onclick="filterPrizeGrid('all')" class="prize-filter-btn active px-3 py-1.5 rounded-lg bg-red-600 text-white shadow-sm transition">全部好禮 (160)</button>
+        <button onclick="filterPrizeGrid('all')" class="prize-filter-btn active px-3 py-1.5 rounded-lg bg-red-600 text-white shadow-sm transition">全部好禮 (161)</button>
         <button onclick="filterPrizeGrid('soothing')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🌸 舒活療癒賞 (26)</button>
         <button onclick="filterPrizeGrid('smart')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⚡ 風尚智能賞 (28)</button>
         <button onclick="filterPrizeGrid('creative')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🎨 童趣創智賞 (10)</button>
-        <button onclick="filterPrizeGrid('living')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🍃 生活美學賞 (96)</button>
+        <button onclick="filterPrizeGrid('living')" class="prize-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🍃 生活美學賞 (97)</button>
       </div>
     </div>
 
@@ -384,7 +384,7 @@
               <span class="w-6 h-6 rounded-full bg-red-600 text-white text-xs flex items-center justify-center font-bold">1</span>
               鎖定抽中名單（點選人名）
             </h3>
-            <span id="station-member-count" class="text-xs font-bold text-slate-400">160 人</span>
+            <span id="station-member-count" class="text-xs font-bold text-slate-400">161 人</span>
           </div>
 
           <!-- 年級班級快捷藥丸標籤 -->
@@ -529,7 +529,7 @@
             等待貴賓抽出第一棒...
           </div>
           <div id="proj-winner-dept" class="text-base md:text-xl font-bold text-slate-200 mt-2">
-            全校 160 位師生人人有獎
+            全校 161 位師生人人有獎
           </div>
           <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-center gap-3">
             <span class="text-sm font-bold text-slate-300">榮獲獎項：</span>
@@ -691,7 +691,7 @@
     const RAFFLE_EMAIL = 'raffle@nses-115.local';
     const MEMBERS_CACHE_KEY = 'NANXING_RAFFLE_MEMBERS_CACHE_V1';
 
-    const DEFAULT_PRIZES = [{"id": "p01", "tier": "smart", "tier_name": "風尚智能賞", "name": "高級直立式電風扇", "total": 2, "remaining": 2, "image": "images/raffle/高級直立式電風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p02", "tier": "smart", "tier_name": "風尚智能賞", "name": "智慧感應式垃圾桶", "total": 1, "remaining": 1, "image": "images/raffle/智慧感應式垃圾桶.jpg", "unit": "台", "icon": "fa-trash-can", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p03", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "彼得兔不鏽鋼保溫杯", "total": 2, "remaining": 2, "image": "images/raffle/彼得兔不鏽鋼保溫杯.jpg", "unit": "個", "icon": "fa-mug-hot", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p04", "tier": "creative", "tier_name": "童趣創智賞", "name": "超萌水豚造型後背包", "total": 1, "remaining": 1, "image": "images/raffle/超萌水豚造型後背包.jpg", "unit": "個", "icon": "fa-bag-shopping", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p05", "tier": "creative", "tier_name": "童趣創智賞", "name": "多功能減壓實用後背包", "total": 1, "remaining": 1, "image": "images/raffle/多功能減壓實用後背包.jpg", "unit": "個", "icon": "fa-briefcase", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p06", "tier": "creative", "tier_name": "童趣創智賞", "name": "蠟筆小新餐具餐盒套裝組", "total": 1, "remaining": 1, "image": "images/raffle/蠟筆小新餐具餐盒套裝組.jpg", "unit": "組", "icon": "fa-utensils", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p07", "tier": "living", "tier_name": "生活美學賞", "name": "精選水果刀具組", "total": 1, "remaining": 1, "image": "images/raffle/精選水果刀具組.jpg", "unit": "套", "icon": "fa-kitchen-set", "stage": 2, "sponsor": "蔡博安顧問"}, {"id": "p09", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "長形萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/長形萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2, "sponsor": "黃柄輝顧問"}, {"id": "p10", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "短型萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/短型萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2, "sponsor": "黃柄輝顧問"}, {"id": "p11", "tier": "creative", "tier_name": "童趣創智賞", "name": "Smartivity 木質益智拼組玩具", "total": 7, "remaining": 7, "image": "images/raffle/Smartivity 木質益智拼組玩具.jpg", "unit": "盒", "icon": "fa-puzzle-piece", "stage": 3, "sponsor": "蔡博安顧問"}, {"id": "p12", "tier": "smart", "tier_name": "風尚智能賞", "name": "Panasonic 負離子吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Panasonic吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p13", "tier": "smart", "tier_name": "風尚智能賞", "name": "Kinyo 大風量吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Kinyo吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p14", "tier": "smart", "tier_name": "風尚智能賞", "name": "迷你型便攜旅行吹風機", "total": 5, "remaining": 5, "image": "images/raffle/迷你型便攜旅行吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 2, "sponsor": "郭雅婷會長"}, {"id": "p15", "tier": "smart", "tier_name": "風尚智能賞", "name": "隨身手持小風扇", "total": 10, "remaining": 10, "image": "images/raffle/隨身手持小風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 2, "sponsor": "郭雅婷會長"}, {"id": "p16", "tier": "living", "tier_name": "生活美學賞", "name": "台灣優質在地好米 (3kg)", "total": 5, "remaining": 5, "image": "images/raffle/台灣優質在地好米 (3kg).jpg", "unit": "包", "icon": "fa-bowl-rice", "stage": 3, "sponsor": "錦德慈惠堂"}, {"id": "p17", "tier": "living", "tier_name": "生活美學賞", "name": "典雅美型面紙盒", "total": 20, "remaining": 20, "image": "images/raffle/典雅美型面紙盒.jpg", "unit": "個", "icon": "fa-box-open", "stage": 1, "sponsor": "黃柄輝顧問"}, {"id": "p18", "tier": "living", "tier_name": "生活美學賞", "name": "居家優雅防水桌巾", "total": 20, "remaining": 20, "image": "images/raffle/居家優雅防水桌巾.jpg", "unit": "條", "icon": "fa-table-cells", "stage": 1, "sponsor": "黃柄輝顧問"}, {"id": "p19", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "方形親膚小枕", "total": 20, "remaining": 20, "image": "images/raffle/方形親膚小枕.jpg", "unit": "個", "icon": "fa-couch", "stage": 1, "sponsor": "黃柄輝顧問"}, {"id": "p20", "tier": "living", "tier_name": "生活美學賞", "name": "高雅便攜水壺", "total": 25, "remaining": 25, "image": "images/raffle/高雅便攜水壺.png", "unit": "個", "icon": "fa-bottle-water", "stage": 1, "sponsor": "錦德慈惠堂"}, {"id": "p21", "tier": "living", "tier_name": "生活美學賞", "name": "王品集團500元商品卡", "total": 15, "remaining": 15, "image": "images/raffle/王品集團500元商品卡.jpg", "unit": "份", "icon": "fa-ticket", "stage": 4, "sponsor": "王榮晟顧問"}, {"id": "p22", "tier": "living", "tier_name": "生活美學賞", "name": "好運200現金紅包", "total": 5, "remaining": 5, "image": "images/raffle/好運200現金紅包.jpg", "unit": "包", "icon": "fa-envelope-open-text", "stage": 3, "sponsor": "家長委員會"}, {"id": "p23", "tier": "living", "tier_name": "生活美學賞", "name": "驚人100現金紅包", "total": 5, "remaining": 5, "image": "images/raffle/驚人100現金紅包.jpg", "unit": "包", "icon": "fa-envelope-open-text", "stage": 2, "sponsor": "家長委員會"}];
+    const DEFAULT_PRIZES = [{"id": "p01", "tier": "smart", "tier_name": "風尚智能賞", "name": "高級直立式電風扇", "total": 2, "remaining": 2, "image": "images/raffle/高級直立式電風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p02", "tier": "smart", "tier_name": "風尚智能賞", "name": "智慧感應式垃圾桶", "total": 1, "remaining": 1, "image": "images/raffle/智慧感應式垃圾桶.jpg", "unit": "台", "icon": "fa-trash-can", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p03", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "彼得兔不鏽鋼保溫杯", "total": 2, "remaining": 2, "image": "images/raffle/彼得兔不鏽鋼保溫杯.jpg", "unit": "個", "icon": "fa-mug-hot", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p04", "tier": "creative", "tier_name": "童趣創智賞", "name": "超萌水豚造型後背包", "total": 1, "remaining": 1, "image": "images/raffle/超萌水豚造型後背包.jpg", "unit": "個", "icon": "fa-bag-shopping", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p05", "tier": "creative", "tier_name": "童趣創智賞", "name": "多功能減壓實用後背包", "total": 1, "remaining": 1, "image": "images/raffle/多功能減壓實用後背包.jpg", "unit": "個", "icon": "fa-briefcase", "stage": 4, "sponsor": "郭雅婷會長"}, {"id": "p06", "tier": "creative", "tier_name": "童趣創智賞", "name": "蠟筆小新餐具餐盒套裝組", "total": 1, "remaining": 1, "image": "images/raffle/蠟筆小新餐具餐盒套裝組.jpg", "unit": "組", "icon": "fa-utensils", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p07", "tier": "living", "tier_name": "生活美學賞", "name": "精選水果刀具組", "total": 1, "remaining": 1, "image": "images/raffle/精選水果刀具組.jpg", "unit": "套", "icon": "fa-kitchen-set", "stage": 2, "sponsor": "蔡博安顧問"}, {"id": "p09", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "長形萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/長形萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2, "sponsor": "黃柄輝顧問"}, {"id": "p10", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "短型萌萌趴趴狗抱枕", "total": 2, "remaining": 2, "image": "images/raffle/短型萌萌趴趴狗抱枕.jpg", "unit": "隻", "icon": "fa-dog", "stage": 2, "sponsor": "黃柄輝顧問"}, {"id": "p11", "tier": "creative", "tier_name": "童趣創智賞", "name": "Smartivity 木質益智拼組玩具", "total": 7, "remaining": 7, "image": "images/raffle/Smartivity 木質益智拼組玩具.jpg", "unit": "盒", "icon": "fa-puzzle-piece", "stage": 3, "sponsor": "蔡博安顧問"}, {"id": "p12", "tier": "smart", "tier_name": "風尚智能賞", "name": "Panasonic 負離子吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Panasonic吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p13", "tier": "smart", "tier_name": "風尚智能賞", "name": "Kinyo 大風量吹風機", "total": 5, "remaining": 5, "image": "images/raffle/Kinyo吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 3, "sponsor": "郭雅婷會長"}, {"id": "p14", "tier": "smart", "tier_name": "風尚智能賞", "name": "迷你型便攜旅行吹風機", "total": 5, "remaining": 5, "image": "images/raffle/迷你型便攜旅行吹風機.jpg", "unit": "台", "icon": "fa-wind", "stage": 2, "sponsor": "郭雅婷會長"}, {"id": "p15", "tier": "smart", "tier_name": "風尚智能賞", "name": "隨身手持小風扇", "total": 10, "remaining": 10, "image": "images/raffle/隨身手持小風扇.jpg", "unit": "台", "icon": "fa-fan", "stage": 2, "sponsor": "郭雅婷會長"}, {"id": "p16", "tier": "living", "tier_name": "生活美學賞", "name": "台灣優質在地好米 (3kg)", "total": 5, "remaining": 5, "image": "images/raffle/台灣優質在地好米 (3kg).jpg", "unit": "包", "icon": "fa-bowl-rice", "stage": 3, "sponsor": "錦德慈惠堂"}, {"id": "p17", "tier": "living", "tier_name": "生活美學賞", "name": "典雅美型面紙盒", "total": 20, "remaining": 20, "image": "images/raffle/典雅美型面紙盒.jpg", "unit": "個", "icon": "fa-box-open", "stage": 1, "sponsor": "黃柄輝顧問"}, {"id": "p18", "tier": "living", "tier_name": "生活美學賞", "name": "居家優雅防水桌巾", "total": 20, "remaining": 20, "image": "images/raffle/居家優雅防水桌巾.jpg", "unit": "條", "icon": "fa-table-cells", "stage": 1, "sponsor": "黃柄輝顧問"}, {"id": "p19", "tier": "soothing", "tier_name": "舒活療癒賞", "name": "方形親膚小枕", "total": 20, "remaining": 20, "image": "images/raffle/方形親膚小枕.jpg", "unit": "個", "icon": "fa-couch", "stage": 1, "sponsor": "黃柄輝顧問"}, {"id": "p20", "tier": "living", "tier_name": "生活美學賞", "name": "高雅便攜水壺", "total": 26, "remaining": 26, "image": "images/raffle/高雅便攜水壺.png", "unit": "個", "icon": "fa-bottle-water", "stage": 1, "sponsor": "錦德慈惠堂"}, {"id": "p21", "tier": "living", "tier_name": "生活美學賞", "name": "王品集團500元商品卡", "total": 15, "remaining": 15, "image": "images/raffle/王品集團500元商品卡.jpg", "unit": "份", "icon": "fa-ticket", "stage": 4, "sponsor": "王榮晟顧問"}, {"id": "p22", "tier": "living", "tier_name": "生活美學賞", "name": "好運200現金紅包", "total": 5, "remaining": 5, "image": "images/raffle/好運200現金紅包.jpg", "unit": "包", "icon": "fa-envelope-open-text", "stage": 3, "sponsor": "家長委員會"}, {"id": "p23", "tier": "living", "tier_name": "生活美學賞", "name": "驚人100現金紅包", "total": 5, "remaining": 5, "image": "images/raffle/驚人100現金紅包.jpg", "unit": "包", "icon": "fa-envelope-open-text", "stage": 2, "sponsor": "家長委員會"}];
 
     let baseMembers = [];
     let cloudGuests = [];
@@ -774,7 +774,7 @@
       document.getElementById('stat-total-prizes').textContent = `${totalPrizes} 份`;
       document.getElementById('stat-drawn-prizes').textContent = `${drawnCount} 份`;
       document.getElementById('stat-claimed-prizes').textContent = `${claimedCount} 份`;
-      document.getElementById('stat-total-members').textContent = members.length > 0 ? `${members.length} 人` : '160+ 人';
+      document.getElementById('stat-total-members').textContent = members.length > 0 ? `${members.length} 人` : '161+ 人';
 
       document.getElementById('claim-stat-total').textContent = `${drawnCount} 份`;
       document.getElementById('claim-stat-claimed').textContent = `${claimedCount} 份`;
@@ -1549,7 +1549,7 @@
 
       if (records.length === 0) {
         nameEl.textContent = '等待長官貴賓抽出第一棒...';
-        deptEl.textContent = '全校 160 位師生 人人有獎！';
+        deptEl.textContent = '全校 161 位師生 人人有獎！';
         prizeEl.textContent = '即將揭曉';
         listEl.innerHTML = `<div class="text-center text-slate-400 py-6 font-bold">目前尚無抽獎紀錄，請長官貴賓登台抽獎！</div>`;
         return;
